@@ -47,29 +47,43 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-18 sm:h-20 transition-all duration-300">
-          {/* Desktop Left Nav (Zone 1) */}
-          <nav className="hidden md:flex flex-1 items-center justify-start space-x-5 lg:space-x-8">
-            <a
-              href="#presentation"
-              className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
-            >
-              Présentation
-            </a>
-            <a
-              href="#prestations"
-              className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
-            >
-              Prestations
-            </a>
-            <a
-              href="#equipe"
-              className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
-            >
-              L'équipe
-            </a>
-          </nav>
+          {/* Left Zone (Flex-1) */}
+          <div className="flex-1 flex items-center justify-start">
+            {/* Desktop Left Nav */}
+            <nav className="hidden md:flex items-center space-x-5 lg:space-x-8">
+              <a
+                href="#presentation"
+                className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
+              >
+                Présentation
+              </a>
+              <a
+                href="#prestations"
+                className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
+              >
+                Prestations
+              </a>
+              <a
+                href="#equipe"
+                className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
+              >
+                L'équipe
+              </a>
+            </nav>
 
-          {/* Center Logo (Zone 2) - Animated on scroll */}
+            {/* Mobile Left: Direct Call Button */}
+            <div className="flex md:hidden items-center">
+              <a
+                href={`tel:${SALON_INFO.phoneRaw}`}
+                className="p-2 text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white rounded-full border border-[#CBA338]/40 dark:border-[#FFE88B]/40 hover:border-[#CBA338] dark:hover:border-[#FFE88B] transition-colors"
+                aria-label="Appeler le salon au 06 59 26 65 33"
+              >
+                <Phone className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+
+          {/* Center Logo (Zone 2) - Perfectly Centered on Mobile, Tablet & Desktop */}
           <div className="flex items-center justify-center shrink-0 px-2 sm:px-4 md:px-6 z-20">
             <Link
               href="/"
@@ -83,8 +97,8 @@ export default function Header() {
               <div
                 className={`rounded-full overflow-hidden p-1 sm:p-1.5 md:p-2 bg-white flex items-center justify-center transition-all duration-300 ease-out ${
                   isScrolled
-                    ? 'w-[44px] h-[44px] sm:w-[50px] sm:h-[50px] md:w-[58px] md:h-[58px] lg:w-[64px] lg:h-[64px]'
-                    : 'w-[51px] h-[51px] sm:w-[71px] sm:h-[71px] md:w-[95px] md:h-[95px] lg:w-[115px] lg:h-[115px] xl:w-[128px] xl:h-[128px]'
+                    ? 'w-[40px] h-[40px] sm:w-[46px] sm:h-[46px] md:w-[52px] md:h-[52px] lg:w-[58px] lg:h-[58px]'
+                    : 'w-[44px] h-[44px] sm:w-[61px] sm:h-[61px] md:w-[85px] md:h-[85px] lg:w-[105px] lg:h-[105px] xl:w-[118px] xl:h-[118px]'
                 }`}
               >
                 <Image
@@ -92,7 +106,7 @@ export default function Header() {
                   alt="Logo Salon Tendance Attitud Allauch"
                   width={145}
                   height={145}
-                  sizes="(max-width: 640px) 68px, (max-width: 768px) 88px, (max-width: 1024px) 112px, (max-width: 1280px) 132px, 145px"
+                  sizes="(max-width: 640px) 44px, (max-width: 768px) 61px, (max-width: 1024px) 85px, (max-width: 1280px) 105px, 118px"
                   className="w-full h-full object-contain"
                   priority
                 />
@@ -100,57 +114,53 @@ export default function Header() {
             </Link>
           </div>
 
-          {/* Desktop Right Nav & CTA (Zone 3) */}
-          <div className="hidden md:flex flex-1 items-center justify-end space-x-3 lg:space-x-5">
-            <a
-              href="#contact"
-              className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
-            >
-              Contact & Accès
-            </a>
-            <button
-              type="button"
-              onClick={toggleTheme}
-              aria-label={theme === 'dark' ? 'Basculer vers le mode clair' : 'Basculer vers le mode sombre'}
-              title={theme === 'dark' ? 'Basculer vers le mode clair' : 'Basculer vers le mode sombre'}
-              className="p-2 rounded-full text-[#242B17] dark:text-[#FFE88B] hover:bg-[#EADFCB]/40 dark:hover:bg-[#2E361E] hover:text-[#CBA338] dark:hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-[#CBA338]/50 dark:focus:ring-[#FFE88B]/50"
-            >
-              {theme === 'dark' ? (
-                <Sun className="w-5 h-5 text-gold-400" />
-              ) : (
-                <Moon className="w-5 h-5 text-[#242B17]" />
-              )}
-            </button>
-            <Button
-              asLink
-              href={SALON_INFO.bookingUrl}
-              target="_blank"
-              variant="gold"
-              size="md"
-              className="shadow-sm hover:shadow-md px-4 lg:px-5 py-2.5 rounded-lg whitespace-nowrap"
-            >
-              <span className="text-xs lg:text-sm font-bold tracking-wider">PRENDRE RDV</span>
-            </Button>
-          </div>
+          {/* Right Zone (Flex-1) */}
+          <div className="flex-1 flex items-center justify-end">
+            {/* Desktop Right Nav & CTA */}
+            <div className="hidden md:flex items-center space-x-3 lg:space-x-5">
+              <a
+                href="#contact"
+                className="text-sm lg:text-base font-bold tracking-wider text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white transition-colors whitespace-nowrap"
+              >
+                Contact & Accès
+              </a>
+              <button
+                type="button"
+                onClick={toggleTheme}
+                aria-label={theme === 'dark' ? 'Basculer vers le mode clair' : 'Basculer vers le mode sombre'}
+                title={theme === 'dark' ? 'Basculer vers le mode clair' : 'Basculer vers le mode sombre'}
+                className="p-2 rounded-full text-[#242B17] dark:text-[#FFE88B] hover:bg-[#EADFCB]/40 dark:hover:bg-[#2E361E] hover:text-[#CBA338] dark:hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-[#CBA338]/50 dark:focus:ring-[#FFE88B]/50"
+              >
+                {theme === 'dark' ? (
+                  <Sun className="w-5 h-5 text-gold-400" />
+                ) : (
+                  <Moon className="w-5 h-5 text-[#242B17]" />
+                )}
+              </button>
+              <Button
+                asLink
+                href={SALON_INFO.bookingUrl}
+                target="_blank"
+                variant="gold"
+                size="md"
+                className="shadow-sm hover:shadow-md px-4 lg:px-5 py-2.5 rounded-lg whitespace-nowrap"
+              >
+                <span className="text-xs lg:text-sm font-bold tracking-wider">PRENDRE RDV</span>
+              </Button>
+            </div>
 
-          {/* Mobile Phone & Hamburger */}
-          <div className="flex items-center space-x-2 md:hidden ml-auto">
-            <a
-              href={`tel:${SALON_INFO.phoneRaw}`}
-              className="p-2 text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white rounded-full border border-[#CBA338]/40 dark:border-[#FFE88B]/40 hover:border-[#CBA338] dark:hover:border-[#FFE88B] transition-colors"
-              aria-label="Appeler le salon au 06 59 26 65 33"
-            >
-              <Phone className="w-4 h-4" />
-            </a>
-            <button
-              onClick={toggleMenu}
-              type="button"
-              className="p-2 text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-[#CBA338]/50 dark:focus:ring-[#FFE88B]/50"
-              aria-label={isOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
-              aria-expanded={isOpen}
-            >
-              {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-            </button>
+            {/* Mobile Right: Hamburger Menu */}
+            <div className="flex md:hidden items-center">
+              <button
+                onClick={toggleMenu}
+                type="button"
+                className="p-2 text-[#242B17] dark:text-[#FFE88B] hover:text-[#CBA338] dark:hover:text-white rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-[#CBA338]/50 dark:focus:ring-[#FFE88B]/50"
+                aria-label={isOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
+                aria-expanded={isOpen}
+              >
+                {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+              </button>
+            </div>
           </div>
         </div>
       </div>
