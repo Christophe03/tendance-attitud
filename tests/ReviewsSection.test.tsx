@@ -5,13 +5,57 @@ import ReviewsSection from '../src/components/home/ReviewsSection';
 import { REVIEWS } from '../src/data/reviews';
 
 describe('ReviewsSection Component', () => {
-  it('renders heading with stars and displays review card', () => {
+  it('renders golden heading and subtitle', () => {
     render(<ReviewsSection />);
-    expect(screen.getByText(/Vous nous faites/i)).toBeInTheDocument();
-    expect(screen.getByText(/confiance/i)).toBeInTheDocument();
-    expect(screen.getByText(/5,0/i)).toBeInTheDocument();
-    expect(screen.getByText(new RegExp(REVIEWS[0].comment, 'i'))).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', {
+        level: 2,
+        name: /Des transformations capillaires, des cheveux sublimés et surtout : des clients satisfaits/i,
+      })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/\+ 200 avis : merci pour votre confiance et votre fidélité/i)
+    ).toBeInTheDocument();
+    expect(screen.getByText(/Vous nous faites confiance/i)).toBeInTheDocument();
+  });
+
+  it('renders 2 before / after transformation cards with Avant and Après badges', () => {
+    render(<ReviewsSection />);
+    // Card titles
+    expect(
+      screen.getByText(/Transformation Cheveux Bouclés \/ Texturés/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/Transformation Balayage \/ Éclat/i)
+    ).toBeInTheDocument();
+
+    // Badges Avant & Après (2 cards -> at least 2 of each)
+    const avantBadges = screen.getAllByText(/^Avant$/i);
+    const apresBadges = screen.getAllByText(/^Après$/i);
+    expect(avantBadges.length).toBeGreaterThanOrEqual(2);
+    expect(apresBadges.length).toBeGreaterThanOrEqual(2);
+
+    // Image alt attributes
+    expect(
+      screen.getByAltText(/Avant transformation - Cheveux Bouclés \/ Texturés/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByAltText(/Après transformation - Cheveux Bouclés \/ Texturés/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByAltText(/Avant transformation - Balayage \/ Éclat/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByAltText(/Après transformation - Balayage \/ Éclat/i)
+    ).toBeInTheDocument();
+  });
+
+  it('renders customer reviews carousel with rating, author, date and comment', () => {
+    render(<ReviewsSection />);
+    expect(screen.getByText(/5,0 ★/i)).toBeInTheDocument();
+    expect(screen.getByText(new RegExp(REVIEWS[0].author, 'i'))).toBeInTheDocument();
     expect(screen.getByText(new RegExp(REVIEWS[0].date, 'i'))).toBeInTheDocument();
+    expect(screen.getByText(new RegExp(REVIEWS[0].comment, 'i'))).toBeInTheDocument();
   });
 
   it('navigates to next and previous review on arrow click', async () => {
@@ -38,7 +82,7 @@ describe('ReviewsSection Component', () => {
   it('wraps around to the last review when clicking previous from first review', async () => {
     render(<ReviewsSection />);
     const prevBtn = screen.getByLabelText(/Avis précédent/i);
-    
+
     // Clicking previous from first review should cycle to last review
     await act(async () => {
       fireEvent.click(prevBtn);

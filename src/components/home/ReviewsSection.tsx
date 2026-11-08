@@ -3,9 +3,8 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Star } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { REVIEWS } from '../../data/reviews';
-import LetterReveal from '../ui/LetterReveal';
 
 const slideVariants = {
   enter: (direction: number) => ({
@@ -57,35 +56,134 @@ export default function ReviewsSection() {
 
   return (
     <section
-      aria-label="Avis clients - Vous nous faites confiance"
-      className="relative w-full max-w-5xl mx-auto px-4 py-12 sm:py-16 overflow-hidden"
+      aria-label="Avis clients - Des transformations capillaires et clients satisfaits"
+      className="w-full bg-[#242B17] text-white py-16 sm:py-24 my-10 relative overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onFocus={() => setIsPaused(true)}
       onBlur={() => setIsPaused(false)}
     >
-      {/* Calligraphy & Editorial Header matching Canva mockup */}
-      <div className="flex flex-col items-center justify-center text-center mb-8 sm:mb-12 select-none px-4">
-        <h2 className="relative inline-flex items-center justify-center">
-          {/* Accessible text for SEO, test runners & screen readers */}
-          <span className="sr-only">
-            <span>Vous nous faites</span> <span>confiance</span>
-          </span>
-
-          {/* Exact pixel-perfect artwork from design mockup with 0 drift and identical spacing */}
+      {/* Golden Header & Subtitle */}
+      <div className="flex flex-col items-center justify-center text-center px-4 mb-10 select-none">
+        {/* Subtle authentic calligraphy badge with accessible text */}
+        <div className="mb-4">
+          <span className="sr-only">Vous nous faites confiance</span>
           <Image
             src="/images/vous-nous-faites-confiance@2x.webp"
             alt="Vous nous faites confiance"
-            width={470}
-            height={88}
+            width={380}
+            height={70}
             priority
-            className="w-auto h-12 sm:h-16 md:h-20 lg:h-22 max-w-[90vw] object-contain drop-shadow-sm pointer-events-none"
+            className="w-auto h-9 sm:h-12 md:h-14 max-w-[85vw] object-contain drop-shadow-sm opacity-95 pointer-events-none"
           />
+        </div>
+
+        <h2 className="font-times-cond font-bold text-2xl sm:text-3xl md:text-4xl text-[#FFE88B] text-center max-w-4xl mx-auto px-4 leading-tight mb-3">
+          Des transformations capillaires, des cheveux sublimés et surtout : des clients satisfaits
         </h2>
+
+        <p className="text-center text-sm sm:text-base md:text-lg text-[#FFE88B]/90 font-medium tracking-wide mb-10">
+          + 200 avis : merci pour votre confiance et votre fidélité
+        </p>
+      </div>
+
+      {/* 2 Before / After Transformation Cards */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto px-4 mb-14">
+        {/* Card 1: Transformation Cheveux Bouclés / Texturés */}
+        <div className="rounded-2xl sm:rounded-3xl overflow-hidden border border-gold-400/30 shadow-2xl bg-olive-900 flex flex-col group transition-all duration-300 hover:border-gold-400/60">
+          <div className="relative aspect-[4/3] w-full overflow-hidden flex">
+            {/* Before (Avant) */}
+            <div className="relative w-1/2 h-full overflow-hidden border-r border-white/20">
+              <Image
+                src="/photos/acceuil boucle 2.jpeg"
+                alt="Avant transformation - Cheveux Bouclés / Texturés"
+                fill
+                sizes="(max-width: 768px) 50vw, 400px"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span className="absolute top-3 left-3 bg-black/70 backdrop-blur-md text-white text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider border border-white/20 shadow-md">
+                Avant
+              </span>
+            </div>
+
+            {/* Central Dividing Split Line */}
+            <div className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-[#FFE88B]/60 shadow-lg z-10 pointer-events-none" />
+
+            {/* After (Après) */}
+            <div className="relative w-1/2 h-full overflow-hidden">
+              <Image
+                src="/photos/coupe texturisante.jpeg"
+                alt="Après transformation - Cheveux Bouclés / Texturés"
+                fill
+                sizes="(max-width: 768px) 50vw, 400px"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span className="absolute top-3 right-3 bg-[#FFE88B] text-[#242B17] text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md">
+                Après
+              </span>
+            </div>
+          </div>
+
+          {/* Card Label / Footer */}
+          <div className="p-4 sm:p-5 bg-olive-900/95 text-center flex-1 flex flex-col justify-center border-t border-gold-400/20">
+            <h3 className="font-times-cond font-bold text-lg sm:text-xl text-[#FFE88B] mb-1">
+              Transformation Cheveux Bouclés / Texturés
+            </h3>
+            <p className="text-xs sm:text-sm text-gray-300 font-light">
+              Coupe sur-mesure & révélation du volume et de la boucle naturelle
+            </p>
+          </div>
+        </div>
+
+        {/* Card 2: Transformation Balayage / Éclat */}
+        <div className="rounded-2xl sm:rounded-3xl overflow-hidden border border-gold-400/30 shadow-2xl bg-olive-900 flex flex-col group transition-all duration-300 hover:border-gold-400/60">
+          <div className="relative aspect-[4/3] w-full overflow-hidden flex">
+            {/* Before (Avant) */}
+            <div className="relative w-1/2 h-full overflow-hidden border-r border-white/20">
+              <Image
+                src="/photos/acceuil 1.jpeg"
+                alt="Avant transformation - Balayage / Éclat"
+                fill
+                sizes="(max-width: 768px) 50vw, 400px"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span className="absolute top-3 left-3 bg-black/70 backdrop-blur-md text-white text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider border border-white/20 shadow-md">
+                Avant
+              </span>
+            </div>
+
+            {/* Central Dividing Split Line */}
+            <div className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-[#FFE88B]/60 shadow-lg z-10 pointer-events-none" />
+
+            {/* After (Après) */}
+            <div className="relative w-1/2 h-full overflow-hidden">
+              <Image
+                src="/photos/nos blonds.jpeg"
+                alt="Après transformation - Balayage / Éclat"
+                fill
+                sizes="(max-width: 768px) 50vw, 400px"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <span className="absolute top-3 right-3 bg-[#FFE88B] text-[#242B17] text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md">
+                Après
+              </span>
+            </div>
+          </div>
+
+          {/* Card Label / Footer */}
+          <div className="p-4 sm:p-5 bg-olive-900/95 text-center flex-1 flex flex-col justify-center border-t border-gold-400/20">
+            <h3 className="font-times-cond font-bold text-lg sm:text-xl text-[#FFE88B] mb-1">
+              Transformation Balayage / Éclat
+            </h3>
+            <p className="text-xs sm:text-sm text-gray-300 font-light">
+              Blond lumineux, reflets fondus & brillance miroir
+            </p>
+          </div>
+        </div>
       </div>
 
       {/* Reviews Carousel Wrapper */}
-      <div className="relative flex items-center justify-center gap-2 sm:gap-4 md:gap-6 max-w-3xl mx-auto">
+      <div className="relative flex items-center justify-center gap-2 sm:gap-4 md:gap-6 max-w-3xl mx-auto px-4">
         {/* Navigation Previous Button */}
         <button
           type="button"
@@ -170,10 +268,10 @@ export default function ReviewsSection() {
               aria-selected={isActive}
               aria-label={`Aller à l'avis ${idx + 1}`}
               onClick={() => goToReview(idx)}
-              className={`transition-all duration-300 rounded-full cursor-pointer focus:outline-none focus:ring-2 focus:ring-gold-400/60 ${
+              className={`transition-all duration-300 rounded-full cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#FFE88B]/60 ${
                 isActive
-                  ? 'w-6 h-2 bg-gold-400'
-                  : 'w-2 h-2 bg-gold-400/30 hover:bg-gold-400/60'
+                  ? 'w-6 h-2 bg-[#FFE88B]'
+                  : 'w-2 h-2 bg-[#FFE88B]/30 hover:bg-[#FFE88B]/60'
               }`}
             />
           );
