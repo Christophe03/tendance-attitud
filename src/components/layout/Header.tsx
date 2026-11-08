@@ -70,29 +70,29 @@ export default function Header() {
           </nav>
 
           {/* Center Logo (Zone 2) - Animated on scroll */}
-          <div className="flex items-center justify-center shrink-0 px-3 sm:px-6 z-20">
+          <div className="flex items-center justify-center shrink-0 px-2 sm:px-4 md:px-6 z-20">
             <Link
               href="/"
-              className={`group relative flex items-center justify-center rounded-full bg-white shadow-md transition-all duration-300 ease-out hover:scale-105 ${
+              className={`group relative flex items-center justify-center rounded-full bg-white transition-all duration-300 ease-out hover:scale-105 ${
                 isScrolled
                   ? 'translate-y-0 shadow-[0_4px_16px_rgba(0,0,0,0.12)] ring-1 ring-[#EADFCB] dark:ring-gold-500/30'
-                  : 'translate-y-2.5 sm:translate-y-3.5 shadow-[0_8px_24px_rgba(0,0,0,0.18)] ring-2 ring-[#EADFCB]/80 dark:ring-gold-500/40'
+                  : 'translate-y-2 sm:translate-y-3.5 md:translate-y-5 lg:translate-y-6 shadow-[0_8px_30px_rgba(0,0,0,0.15)] dark:shadow-[0_8px_30px_rgba(0,0,0,0.5)] ring-2 ring-[#EADFCB]/80 dark:ring-gold-500/40'
               }`}
               aria-label="Retour à l'accueil Salon Tendance Attitud"
             >
               <div
-                className={`rounded-full overflow-hidden p-1 sm:p-1.5 bg-white flex items-center justify-center transition-all duration-300 ease-out ${
+                className={`rounded-full overflow-hidden p-1 sm:p-1.5 md:p-2 bg-white flex items-center justify-center transition-all duration-300 ease-out ${
                   isScrolled
-                    ? 'w-[48px] h-[48px] sm:w-[54px] sm:h-[54px]'
-                    : 'w-[64px] h-[64px] sm:w-[78px] sm:h-[78px] md:w-[86px] md:h-[86px]'
+                    ? 'w-[52px] h-[52px] sm:w-[60px] sm:h-[60px] md:w-[68px] md:h-[68px] lg:w-[76px] lg:h-[76px]'
+                    : 'w-[68px] h-[68px] sm:w-[88px] sm:h-[88px] md:w-[112px] md:h-[112px] lg:w-[132px] lg:h-[132px] xl:w-[145px] xl:h-[145px]'
                 }`}
               >
                 <Image
                   src="/images/logo.png"
                   alt="Logo Salon Tendance Attitud Allauch"
-                  width={90}
-                  height={90}
-                  sizes="(max-width: 640px) 64px, 86px"
+                  width={145}
+                  height={145}
+                  sizes="(max-width: 640px) 68px, (max-width: 768px) 88px, (max-width: 1024px) 112px, (max-width: 1280px) 132px, 145px"
                   className="w-full h-full object-contain"
                   priority
                 />
