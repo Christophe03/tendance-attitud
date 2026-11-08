@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState, useEffect, useMemo } from 'react';
-import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { MapPin, Phone, Clock, Navigation, Calendar, Sparkles, ExternalLink } from 'lucide-react';
 import { SALON_INFO, isSalonOpenNow, getParisScheduleIndex } from '../../data/salonInfo';
@@ -44,23 +43,23 @@ export default function ContactMapSection() {
         >
           <div>
             {/* Eyebrow */}
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E2513] border border-[#FFE88B]/30 text-gold-300 text-xs font-semibold tracking-wider uppercase mb-4">
-              <Sparkles className="w-3.5 h-3.5 text-gold-400" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white dark:bg-[#1E2513] border border-[#EADFCB] dark:border-[#FFE88B]/30 text-[#8B6E1C] dark:text-gold-300 text-xs font-semibold tracking-wider uppercase mb-4 shadow-sm">
+              <Sparkles className="w-3.5 h-3.5 text-[#CBA338] dark:text-gold-400" />
               <span>Rendez-nous visite</span>
             </div>
 
             {/* Main Editorial Heading */}
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-gold-400 font-bold leading-tight tracking-tight mb-4">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#242B17] dark:text-gold-400 font-bold leading-tight tracking-tight mb-4">
               <LetterReveal text="Salon Tendance Attitud" stagger={0.04} />
             </h2>
 
-            <p className="text-sm sm:text-base text-[#F7F5EE]/80 leading-relaxed font-light mb-6">
+            <p className="text-sm sm:text-base text-[#5A6547] dark:text-[#F7F5EE]/80 leading-relaxed font-light mb-6">
               {SALON_INFO.tagline}. Nous vous accueillons au cœur d'Allauch pour sublimer vos
               cheveux dans une ambiance chaleureuse et raffinée.
             </p>
 
             {/* Live Status Badge */}
-            <div className="mb-6 inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-[#1E2513] border border-[#FFE88B]/20 shadow-sm">
+            <div className="mb-6 inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-white dark:bg-[#1E2513] border border-[#EADFCB] dark:border-[#FFE88B]/20 text-[#242B17] dark:text-[#F7F5EE] shadow-sm">
               <span className="relative flex h-3 w-3">
                 {status.isOpen ? (
                   <>
@@ -72,10 +71,10 @@ export default function ContactMapSection() {
                 )}
               </span>
               <div>
-                <span className="text-xs font-semibold uppercase tracking-wider block text-[#F7F5EE]">
+                <span className="text-xs font-semibold uppercase tracking-wider block text-[#242B17] dark:text-[#F7F5EE]">
                   {status.isOpen ? 'Actuellement ouvert' : 'Actuellement fermé'}
                 </span>
-                <span className="text-[11px] text-[#F7F5EE]/60 block">{status.nextStatus}</span>
+                <span className="text-[11px] text-[#5A6547] dark:text-[#F7F5EE]/60 block">{status.nextStatus}</span>
               </div>
             </div>
 
@@ -86,49 +85,49 @@ export default function ContactMapSection() {
                 href={googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-start gap-3 p-3 rounded-2xl bg-[#1E2513]/60 border border-[#23301F] hover:border-[#FFE88B]/40 transition-colors"
+                className="group flex items-start gap-3 p-3 rounded-2xl bg-white dark:bg-[#1E2513] border border-[#EADFCB] dark:border-[#23301F] hover:border-[#CBA338]/40 dark:hover:border-[#FFE88B]/40 shadow-sm transition-colors text-[#242B17] dark:text-[#F7F5EE]"
               >
-                <div className="w-9 h-9 rounded-xl bg-gold-400/10 border border-[#FFE88B]/30 flex items-center justify-center flex-shrink-0 text-gold-400 group-hover:bg-gold-400 group-hover:text-black transition-colors">
+                <div className="w-9 h-9 rounded-xl bg-[#EADFCB]/30 dark:bg-gold-400/10 border border-[#CBA338]/30 dark:border-[#FFE88B]/30 flex items-center justify-center flex-shrink-0 text-[#8B6E1C] dark:text-gold-400 group-hover:bg-[#CBA338] dark:group-hover:bg-gold-400 group-hover:text-white dark:group-hover:text-black transition-colors">
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <span className="text-xs text-[#F7F5EE]/60 uppercase tracking-wider font-semibold block">
+                  <span className="text-xs text-[#5A6547] dark:text-[#F7F5EE]/60 uppercase tracking-wider font-semibold block">
                     Adresse
                   </span>
-                  <span className="text-sm text-white group-hover:text-[#FFE88B] transition-colors font-medium">
+                  <span className="text-sm text-[#242B17] dark:text-white group-hover:text-[#8B6E1C] dark:group-hover:text-[#FFE88B] transition-colors font-medium">
                     {SALON_INFO.address.full}
                   </span>
                 </div>
-                <ExternalLink className="w-4 h-4 text-[#F7F5EE]/40 group-hover:text-gold-400 transition-colors flex-shrink-0 self-center" />
+                <ExternalLink className="w-4 h-4 text-[#5A6547]/60 dark:text-[#F7F5EE]/40 group-hover:text-[#8B6E1C] dark:group-hover:text-gold-400 transition-colors flex-shrink-0 self-center" />
               </a>
 
               {/* Phone Click-to-call Link */}
               <a
                 href={`tel:${SALON_INFO.phoneRaw}`}
-                className="group flex items-center gap-3 p-3 rounded-2xl bg-[#1E2513]/60 border border-[#23301F] hover:border-[#FFE88B]/40 transition-colors"
+                className="group flex items-center gap-3 p-3 rounded-2xl bg-white dark:bg-[#1E2513] border border-[#EADFCB] dark:border-[#23301F] hover:border-[#CBA338]/40 dark:hover:border-[#FFE88B]/40 shadow-sm transition-colors text-[#242B17] dark:text-[#F7F5EE]"
               >
-                <div className="w-9 h-9 rounded-xl bg-gold-400/10 border border-[#FFE88B]/30 flex items-center justify-center flex-shrink-0 text-gold-400 group-hover:bg-gold-400 group-hover:text-black transition-colors">
+                <div className="w-9 h-9 rounded-xl bg-[#EADFCB]/30 dark:bg-gold-400/10 border border-[#CBA338]/30 dark:border-[#FFE88B]/30 flex items-center justify-center flex-shrink-0 text-[#8B6E1C] dark:text-gold-400 group-hover:bg-[#CBA338] dark:group-hover:bg-gold-400 group-hover:text-white dark:group-hover:text-black transition-colors">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <span className="text-xs text-[#F7F5EE]/60 uppercase tracking-wider font-semibold block">
+                  <span className="text-xs text-[#5A6547] dark:text-[#F7F5EE]/60 uppercase tracking-wider font-semibold block">
                     Téléphone
                   </span>
-                  <span className="text-sm text-white group-hover:text-[#FFE88B] transition-colors font-semibold tracking-wide">
+                  <span className="text-sm text-[#242B17] dark:text-white group-hover:text-[#8B6E1C] dark:group-hover:text-[#FFE88B] transition-colors font-semibold tracking-wide">
                     {SALON_INFO.phone}
                   </span>
                 </div>
-                <span className="text-xs text-[#FFE88B] underline decoration-[#FFE88B]/40 group-hover:decoration-[#FFE88B] transition-colors">
+                <span className="text-xs text-[#8B6E1C] dark:text-[#FFE88B] underline decoration-[#8B6E1C]/40 dark:decoration-[#FFE88B]/40 group-hover:decoration-[#8B6E1C] dark:group-hover:decoration-[#FFE88B] transition-colors">
                   Appeler
                 </span>
               </a>
             </div>
 
             {/* Opening Hours Table */}
-            <div className="rounded-3xl bg-[#1E2513] border border-[#FFE88B]/20 p-5 sm:p-6 shadow-xl">
-              <div className="flex items-center gap-2 text-gold-400 mb-4 pb-3 border-b border-[#23301F]">
+            <div className="rounded-3xl bg-white dark:bg-[#1E2513] border border-[#EADFCB] dark:border-[#FFE88B]/20 p-5 sm:p-6 shadow-sm dark:shadow-xl text-[#242B17] dark:text-[#F7F5EE]">
+              <div className="flex items-center gap-2 text-[#8B6E1C] dark:text-gold-400 mb-4 pb-3 border-b border-[#EADFCB] dark:border-[#23301F]">
                 <Clock className="w-4 h-4" />
-                <h3 className="font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#F7F5EE]">
+                <h3 className="font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#242B17] dark:text-[#F7F5EE]">
                   Horaires d'ouverture
                 </h3>
               </div>
@@ -136,24 +135,24 @@ export default function ContactMapSection() {
               <ul className="space-y-2.5 text-xs sm:text-sm font-medium tracking-wide">
                 {SALON_INFO.openingHours.map((schedule, idx) => {
                   const isToday = idx === todayScheduleIndex;
-                  // In Canva: Mercredi, Jeudi, Vendredi, Samedi are highlighted gold (#FFE88B), Lundi/Mardi/Dimanche are white
+                  // In Canva: Mercredi, Jeudi, Vendredi, Samedi are highlighted gold (#FFE88B), Lundi/Mardi/Dimanche are neutral
                   const isCanvaGold = ['MERCREDI', 'JEUDI', 'VENDREDI', 'SAMEDI'].includes(schedule.day.toUpperCase());
-                  const textColor = isCanvaGold ? 'text-[#FFE88B]' : 'text-white';
+                  const textColor = isCanvaGold ? 'text-[#8B6E1C] dark:text-[#FFE88B]' : 'text-[#242B17] dark:text-white';
 
                   return (
                     <li
                       key={schedule.day}
                       className={`flex items-center justify-between px-3.5 py-2 rounded-xl transition-colors ${
                         isToday
-                          ? 'bg-[#FFE88B]/15 border border-[#FFE88B]/50 font-bold shadow-sm'
-                          : 'hover:bg-[#2E361E]/50'
+                          ? 'bg-[#FFE88B]/30 dark:bg-[#FFE88B]/15 border border-[#CBA338]/50 dark:border-[#FFE88B]/50 font-bold shadow-sm'
+                          : 'hover:bg-[#EADFCB]/30 dark:hover:bg-[#2E361E]/50'
                       } ${textColor}`}
                     >
                       <span className="tracking-wider">
                         {schedule.day}: {schedule.hours}
                       </span>
                       {isToday && (
-                        <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-[#FFE88B]/20 text-[#FFE88B] border border-[#FFE88B]/40">
+                        <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-[#FFE88B]/40 dark:bg-[#FFE88B]/20 text-[#6B5515] dark:text-[#FFE88B] border border-[#CBA338]/40 dark:border-[#FFE88B]/40">
                           Aujourd'hui
                         </span>
                       )}
@@ -188,7 +187,7 @@ export default function ContactMapSection() {
           transition={{ duration: 0.6, delay: 0.15, ease: 'easeOut' }}
           className="lg:col-span-6 flex flex-col justify-center"
         >
-          <div className="relative w-full aspect-[4/3] sm:aspect-[16/11] lg:h-full lg:min-h-[520px] rounded-3xl overflow-hidden border border-[#FFE88B]/30 shadow-2xl bg-[#1E2513] group">
+          <div className="relative w-full aspect-[4/3] sm:aspect-[16/11] lg:h-full lg:min-h-[520px] rounded-3xl overflow-hidden border border-[#EADFCB] dark:border-[#FFE88B]/30 shadow-xl dark:shadow-2xl bg-white dark:bg-[#1E2513] group">
             {/* Interactive Google Map embed with Allauch Village Tendance Attitud */}
             <iframe
               title="Carte de localisation - Allauch Village Tendance Attitud, 44 avenue Salvador Allende"
@@ -200,18 +199,18 @@ export default function ContactMapSection() {
             />
 
             {/* Top Inset Badge: Location pin */}
-            <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#11180E]/95 border border-gold-400/50 text-gold-300 text-xs font-semibold shadow-lg backdrop-blur-md pointer-events-auto">
-              <MapPin className="w-3.5 h-3.5 text-gold-400" />
+            <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 dark:bg-[#11180E]/95 border border-[#EADFCB] dark:border-gold-400/50 text-[#242B17] dark:text-gold-300 text-xs font-semibold shadow-lg backdrop-blur-md pointer-events-auto">
+              <MapPin className="w-3.5 h-3.5 text-[#CBA338] dark:text-gold-400" />
               <span>Allauch Village — Tendance Attitud</span>
             </div>
 
             {/* Bottom Inset Overlay Card with GPS Button */}
-            <div className="absolute bottom-4 inset-x-4 sm:bottom-6 sm:inset-x-6 z-10 p-4 sm:p-5 rounded-2xl bg-[#11180E]/95 border border-[#FFE88B]/40 shadow-2xl backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between gap-4 pointer-events-auto">
+            <div className="absolute bottom-4 inset-x-4 sm:bottom-6 sm:inset-x-6 z-10 p-4 sm:p-5 rounded-2xl bg-white/95 dark:bg-[#11180E]/95 border border-[#EADFCB] dark:border-[#FFE88B]/40 shadow-2xl backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between gap-4 pointer-events-auto">
               <div className="min-w-0">
-                <span className="font-serif font-bold text-sm sm:text-base text-gold-300 block truncate">
+                <span className="font-serif font-bold text-sm sm:text-base text-[#242B17] dark:text-gold-300 block truncate">
                   Tendance Attitud
                 </span>
-                <span className="text-xs text-[#F7F5EE]/80 block truncate">
+                <span className="text-xs text-[#5A6547] dark:text-[#F7F5EE]/80 block truncate">
                   44 avenue Salvador Allende, 13190 Allauch
                 </span>
               </div>

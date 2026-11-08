@@ -56,15 +56,32 @@ describe('ContactMapSection Component', () => {
     );
   });
 
-  it('displays dynamic open/closed status badge', () => {
-    render(<ContactMapSection />);
+  it('displays dynamic open/closed status badge with indicator dot', () => {
+    const { container } = render(<ContactMapSection />);
     const badge = screen.getByText(/Actuellement (ouvert|fermé)/i);
     expect(badge).toBeInTheDocument();
+
+    // Verify indicator dot exists with emerald (open) or amber (closed) class
+    const dot = container.querySelector('.bg-emerald-500, .bg-amber-500');
+    expect(dot).toBeInTheDocument();
   });
 
   it('highlights current day indicator in hours list', () => {
     render(<ContactMapSection />);
     const todayBadge = screen.getByText(/Aujourd'hui/i);
     expect(todayBadge).toBeInTheDocument();
+  });
+
+  it('supports light and dark mode responsive styling', () => {
+    const { container } = render(<ContactMapSection />);
+    const heading = screen.getByRole('heading', { level: 2 });
+    expect(heading.className).toContain('text-[#242B17]');
+    expect(heading.className).toContain('dark:text-gold-400');
+
+    const cards = container.querySelectorAll('.bg-white');
+    expect(cards.length).toBeGreaterThan(0);
+    cards.forEach((card) => {
+      expect(card.className).toContain('dark:bg-');
+    });
   });
 });

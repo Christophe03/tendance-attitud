@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Alex_Brush, Playfair_Display, Montserrat } from 'next/font/google';
 import localFont from 'next/font/local';
+import { ThemeProvider } from '@/context/ThemeContext';
 import './globals.css';
 
 const bickhamScript = localFont({
@@ -406,12 +407,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className={`${bickhamScript.variable} ${alexBrush.variable} ${playfairDisplay.variable} ${montserrat.variable} ${rightAttitude.variable} ${yellowtail.variable} ${kaushanScript.variable} ${luxuriousScript.variable} ${timesCond.variable}`}>
-      <body className="antialiased bg-olive-800 text-[#F7F5EE] font-sans">
+      <body className="antialiased bg-[#FAF8F5] dark:bg-[#242B17] text-[#242B17] dark:text-[#F7F5EE] font-sans transition-colors duration-300">
+        <ThemeProvider>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {children}
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

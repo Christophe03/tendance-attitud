@@ -1,25 +1,30 @@
+import { ThemeProvider } from '@/context/ThemeContext';
 import Header from '@/components/layout/Header';
 import HeroSection from '@/components/home/HeroSection';
-import ReviewsSection from '@/components/home/ReviewsSection';
+import ServicesGrid from '@/components/home/ServicesGrid';
 import ServicesSection from '@/components/home/ServicesSection';
 import AboutSection from '@/components/home/AboutSection';
 import InstagramSection from '@/components/home/InstagramSection';
+import ReviewsSection from '@/components/home/ReviewsSection';
 import ContactMapSection from '@/components/home/ContactMapSection';
 import Footer from '@/components/layout/Footer';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-olive-800 text-[#FDFBF7] selection:bg-[#FFE88B] selection:text-[#242B17]">
-      <Header />
-      <main id="main-content">
-        <HeroSection />
-        <ReviewsSection />
-        <ServicesSection />
-        <AboutSection />
-        <InstagramSection />
-        <ContactMapSection />
-      </main>
-      <Footer />
-    </div>
+    <ThemeProvider>
+      <div className="min-h-screen bg-[#FAF8F5] dark:bg-[#242B17] text-[#242B17] dark:text-[#FDFBF7] transition-colors duration-300 selection:bg-[#FFE88B] selection:text-[#242B17]">
+        <Header />
+        <main id="main-content">
+          <HeroSection />
+          <ServicesGrid />
+          <ServicesSection />
+          <AboutSection />
+          <InstagramSection />
+          <ReviewsSection />
+          <ContactMapSection />
+        </main>
+        <Footer />
+      </div>
+    </ThemeProvider>
   );
 }
