@@ -97,8 +97,8 @@ export default function Header() {
               <div
                 className={`rounded-full overflow-hidden p-1 sm:p-1.5 md:p-2 bg-white flex items-center justify-center transition-all duration-300 ease-out ${
                   isScrolled
-                    ? 'w-[40px] h-[40px] sm:w-[46px] sm:h-[46px] md:w-[52px] md:h-[52px] lg:w-[58px] lg:h-[58px]'
-                    : 'w-[44px] h-[44px] sm:w-[61px] sm:h-[61px] md:w-[85px] md:h-[85px] lg:w-[105px] lg:h-[105px] xl:w-[118px] xl:h-[118px]'
+                    ? 'w-[48px] h-[48px] sm:w-[54px] sm:h-[54px] md:w-[60px] md:h-[60px] lg:w-[58px] lg:h-[58px]'
+                    : 'w-[54px] h-[54px] sm:w-[71px] sm:h-[71px] md:w-[95px] md:h-[95px] lg:w-[105px] lg:h-[105px] xl:w-[118px] xl:h-[118px]'
                 }`}
               >
                 <Image
