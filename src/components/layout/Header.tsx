@@ -84,7 +84,7 @@ export default function Header() {
                 className={`rounded-full overflow-hidden p-1 sm:p-1.5 md:p-2 bg-white flex items-center justify-center transition-all duration-300 ease-out ${
                   isScrolled
                     ? 'w-[52px] h-[52px] sm:w-[60px] sm:h-[60px] md:w-[68px] md:h-[68px] lg:w-[76px] lg:h-[76px]'
-                    : 'w-[66px] h-[66px] sm:w-[86px] sm:h-[86px] md:w-[110px] md:h-[110px] lg:w-[130px] lg:h-[130px] xl:w-[143px] xl:h-[143px]'
+                    : 'w-[61px] h-[61px] sm:w-[81px] sm:h-[81px] md:w-[105px] md:h-[105px] lg:w-[125px] lg:h-[125px] xl:w-[138px] xl:h-[138px]'
                 }`}
               >
                 <Image
