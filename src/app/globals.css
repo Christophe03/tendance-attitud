@@ -5,6 +5,21 @@
 :root {
   --background: #242B17;
   --foreground: #FDFBF7;
+  --bg-primary: #FAF8F5;
+  --bg-card: #FFFFFF;
+  --text-primary: #242B17;
+  --text-muted: #5A6547;
+  --accent-gold: #CBA338;
+  --border-subtle: #EADFCB;
+}
+
+.dark {
+  --bg-primary: #242B17;
+  --bg-card: #1A2010;
+  --text-primary: #FDFBF7;
+  --text-muted: #D5DECA;
+  --accent-gold: #FFE88B;
+  --border-subtle: rgba(245, 215, 110, 0.25);
 }
 
 @font-face {
