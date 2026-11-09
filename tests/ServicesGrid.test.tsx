@@ -5,16 +5,18 @@ import { describe, it, expect } from 'vitest';
 import ServicesGrid from '@/components/home/ServicesGrid';
 
 describe('ServicesGrid Component', () => {
-  it('renders all 8 specialties', () => {
+  it('renders all 10 prestations in specified order', () => {
     render(<ServicesGrid />);
-    expect(screen.getByText(/Coiffure Événementiel/i)).toBeInTheDocument();
-    expect(screen.getByText(/Coupe\s*[\/\-]?\s*Soin cheveux bouclés/i)).toBeInTheDocument();
-    expect(screen.getByText(/Tresses/i)).toBeInTheDocument();
-    expect(screen.getByText(/Allongement & Volume/i)).toBeInTheDocument();
-    expect(screen.getByText(/Soin Profond/i)).toBeInTheDocument();
-    expect(screen.getByText(/Balayage/i)).toBeInTheDocument();
-    expect(screen.getByText(/Hommes/i)).toBeInTheDocument();
-    expect(screen.getByText(/Colorations/i)).toBeInTheDocument();
+    expect(screen.getByText('Soins sur-mesure')).toBeInTheDocument();
+    expect(screen.getByText('Coupe signature / Coupe texturisante')).toBeInTheDocument();
+    expect(screen.getByText('La couleur')).toBeInTheDocument();
+    expect(screen.getByText('Le blond')).toBeInTheDocument();
+    expect(screen.getByText('La permanente / Afro, permanente')).toBeInTheDocument();
+    expect(screen.getByText('Évènementiel / Mariage')).toBeInTheDocument();
+    expect(screen.getByText('Extensions')).toBeInTheDocument();
+    expect(screen.getByText('Tresses')).toBeInTheDocument();
+    expect(screen.getByText('Homme')).toBeInTheDocument();
+    expect(screen.getByText('Enfants')).toBeInTheDocument();
   });
 
   it('renders diagnostic advice text', () => {
@@ -26,10 +28,10 @@ describe('ServicesGrid Component', () => {
     ).toBeInTheDocument();
   });
 
-  it('renders links to #prestations for all 8 specialty cards', () => {
+  it('renders links to #prestations for all 10 specialty cards', () => {
     render(<ServicesGrid />);
     const links = screen.getAllByRole('link');
-    expect(links.length).toBe(8);
+    expect(links.length).toBe(10);
     links.forEach((link) => {
       expect(link).toHaveAttribute('href', '#prestations');
     });
@@ -38,14 +40,16 @@ describe('ServicesGrid Component', () => {
   it('renders responsive images with appropriate alt text', () => {
     render(<ServicesGrid />);
     const images = screen.getAllByRole('img');
-    expect(images.length).toBe(8);
-    expect(screen.getByAltText(/Coiffure Événementiel/i)).toBeInTheDocument();
-    expect(screen.getByAltText(/Coupe.*Soin cheveux bouclés/i)).toBeInTheDocument();
+    expect(images.length).toBe(10);
+    expect(screen.getByAltText(/Soins sur-mesure/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/Coupe signature/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/La couleur/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/Le blond/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/La permanente/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/Évènementiel/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/Extensions/i)).toBeInTheDocument();
     expect(screen.getByAltText(/Tresses/i)).toBeInTheDocument();
-    expect(screen.getByAltText(/Allongement & Volume/i)).toBeInTheDocument();
-    expect(screen.getByAltText(/Soin Profond/i)).toBeInTheDocument();
-    expect(screen.getByAltText(/Balayage/i)).toBeInTheDocument();
-    expect(screen.getByAltText(/Hommes/i)).toBeInTheDocument();
-    expect(screen.getByAltText(/Colorations/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/Homme/i)).toBeInTheDocument();
+    expect(screen.getByAltText(/Enfants/i)).toBeInTheDocument();
   });
 });

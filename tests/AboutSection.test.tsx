@@ -8,7 +8,8 @@ describe('AboutSection Component', () => {
     render(<AboutSection />);
     expect(screen.getByText(/Le salon, notre équipe/i)).toBeInTheDocument();
     expect(screen.getAllByText(/Nathalie/i).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/Aurélie/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Stéphanie/i).length).toBeGreaterThan(0);
+    expect(screen.getByText(/40 ans d'expérience/i)).toBeInTheDocument();
   });
 
   it('has section id "equipe" for anchor navigation', () => {
@@ -20,15 +21,15 @@ describe('AboutSection Component', () => {
   it('renders team and interior images with valid alt text', () => {
     render(<AboutSection />);
     const nathalieImg = screen.getByAltText(/Nathalie.*équipe.*tendance attitud/i);
-    const aurelieImg = screen.getByAltText(/Aurélie.*équipe.*tendance attitud/i);
+    const stephanieImg = screen.getByAltText(/Stéphanie.*équipe.*tendance attitud/i);
     const interiorImgs = screen.getAllByAltText(/intérieur.*salon.*allauch/i);
 
     expect(nathalieImg).toBeInTheDocument();
-    expect(aurelieImg).toBeInTheDocument();
+    expect(stephanieImg).toBeInTheDocument();
     expect(interiorImgs.length).toBeGreaterThan(0);
 
-    expect(nathalieImg.getAttribute('src')).toMatch(/stephanie|team/);
-    expect(aurelieImg.getAttribute('src')).toMatch(/team|IMG_2863/);
+    expect(nathalieImg.getAttribute('src')).toMatch(/team/);
+    expect(stephanieImg.getAttribute('src')).toMatch(/stephanie/);
     expect(interiorImgs[0].getAttribute('src')).toMatch(/interior(-v2)?\.webp/);
   });
 

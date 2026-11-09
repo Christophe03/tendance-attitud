@@ -14,52 +14,64 @@ interface Specialty {
 
 const SPECIALTIES: Specialty[] = [
   {
-    id: 'evenementiel',
-    title: 'Coiffure Événementiel',
-    image: '/photos/evenementiel.jpg',
-    alt: 'Coiffure Événementiel - Chignon et coiffure de fête',
+    id: 'soins-sur-mesure',
+    title: 'Soins sur-mesure',
+    image: '/photos/soin sur mesure.jpeg',
+    alt: 'Soins sur-mesure capillaires - Salon Tendance Attitud',
   },
   {
-    id: 'boucles',
-    title: 'Coupe / Soin cheveux bouclés',
-    image: '/photos/coupe signature.jpeg',
-    alt: 'Coupe et Soin cheveux bouclés sur mesure',
+    id: 'coupe-signature-texturisante',
+    title: 'Coupe signature / Coupe texturisante',
+    image: '/photos/coupe texturisante.jpeg',
+    alt: 'Coupe signature et coupe texturisante sur cheveux naturels',
+  },
+  {
+    id: 'la-couleur',
+    title: 'La couleur',
+    image: '/photos/coloration.jpeg',
+    alt: 'La couleur - Colorations éclatantes et personnalisées',
+  },
+  {
+    id: 'le-blond',
+    title: 'Le blond',
+    image: '/photos/nos blonds.jpeg',
+    alt: 'Le blond - Balayage et décoloration lumineuse',
+  },
+  {
+    id: 'la-permanente',
+    title: 'La permanente / Afro, permanente',
+    image: '/photos/IMG_4188.jpeg',
+    alt: 'La permanente et Afro permanente sur mesure',
+  },
+  {
+    id: 'evenementiel-mariage',
+    title: 'Évènementiel / Mariage',
+    image: '/photos/evenementiel.jpg',
+    alt: 'Évènementiel et Mariage - Coiffures de fête et chignons',
+  },
+  {
+    id: 'extensions',
+    title: 'Extensions',
+    image: '/photos/extensions.jpeg',
+    alt: 'Extensions capillaires - Allongement et volume',
   },
   {
     id: 'tresses',
     title: 'Tresses',
     image: '/photos/IMG_1508.jpeg',
-    alt: 'Tresses et coiffures nattées professionnelles',
+    alt: 'Tresses et nattes artistiques professionnelles',
   },
   {
-    id: 'extensions',
-    title: 'Allongement & Volume',
-    image: '/photos/extensions.jpeg',
-    alt: 'Allongement & Volume - Pose extensions capillaires',
-  },
-  {
-    id: 'soin-profond',
-    title: 'Soin Profond',
-    image: '/photos/soin sur mesure.jpeg',
-    alt: 'Soin Profond - Soins capillaires réparateurs',
-  },
-  {
-    id: 'balayage',
-    title: 'Balayage',
-    image: '/photos/nos blonds.jpeg',
-    alt: 'Balayage lumineux et fondu naturel',
-  },
-  {
-    id: 'hommes',
-    title: 'Hommes',
+    id: 'homme',
+    title: 'Homme',
     image: '/photos/homme.jpeg',
-    alt: 'Coiffure et coupe pour hommes',
+    alt: 'Coiffure et coupe pour Homme',
   },
   {
-    id: 'colorations',
-    title: 'Colorations',
-    image: '/photos/coloration.jpeg',
-    alt: 'Colorations éclatantes et personnalisées',
+    id: 'enfants',
+    title: 'Enfants',
+    image: '/photos/enfant.jpeg',
+    alt: 'Coiffure et coupe pour Enfants',
   },
 ];
 
@@ -67,11 +79,11 @@ export default function ServicesGrid() {
   return (
     <section
       id="specialites"
-      aria-label="Nos 8 spécialités visuelles"
+      aria-label="Nos spécialités et prestations"
       className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12"
     >
-      {/* 8 Specialties Grid (2 columns on mobile, 4 columns on tablet & desktop) */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
+      {/* 10 Specialties Grid (2 cols mobile, 3 cols tablet, 5 cols desktop) */}
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
         {SPECIALTIES.map((item, index) => (
           <motion.div
             key={item.id}

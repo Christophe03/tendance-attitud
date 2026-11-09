@@ -46,7 +46,7 @@ export default function HeroSection() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/35 pointer-events-none" />
             </motion.div>
 
-            {/* Card 2: Center - Nathalie smiling in front of the salon */}
+            {/* Card 2: Center - Textured hair */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -54,8 +54,8 @@ export default function HeroSection() {
               className="group relative h-[380px] sm:h-[480px] md:h-[580px] lg:h-[640px] rounded-t-[70px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/80 dark:border-gold-400/40 shadow-2xl shadow-black/50 dark:shadow-black/80 bg-olive-900"
             >
               <Image
-                src="/photos/stephanie.jpeg"
-                alt="Nathalie devant le salon de coiffure Tendance Attitud à Allauch"
+                src="/photos/coupe texturisante.jpeg"
+                alt="Coiffure sur cheveux texturisés - Salon Tendance Attitud"
                 fill
                 priority
                 sizes="(max-width: 640px) 33vw, (max-width: 1024px) 30vw, 360px"

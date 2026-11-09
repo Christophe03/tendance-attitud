@@ -14,10 +14,10 @@ describe('HomePage Full Integration', () => {
     expect(screen.getAllByText(/Tous les types de cheveux/i).length).toBeGreaterThanOrEqual(1);
     expect(screen.getByText('Depuis plus de 20 ans')).toBeInTheDocument();
 
-    // 3. ServicesGrid (8 visual specialties)
-    expect(screen.getByRole('region', { name: /Nos 8 spécialités visuelles/i })).toBeInTheDocument();
-    expect(screen.getByText('Coiffure Événementiel')).toBeInTheDocument();
-    expect(screen.getByText('Coupe / Soin cheveux bouclés')).toBeInTheDocument();
+    // 3. ServicesGrid (10 prestations et spécialités)
+    expect(screen.getByRole('region', { name: /spécialités et prestations/i })).toBeInTheDocument();
+    expect(screen.getByText('Soins sur-mesure')).toBeInTheDocument();
+    expect(screen.getByText('Coupe signature / Coupe texturisante')).toBeInTheDocument();
 
     // 4. ServicesSection (Diagnostic & Devis, drinks, prestations)
     expect(screen.getByRole('region', { name: 'Nos prestations' })).toBeInTheDocument();
@@ -48,7 +48,7 @@ describe('HomePage Full Integration', () => {
     // Verify DOM sequence matches Canva mockup order exactly
     const header = screen.getByRole('banner');
     const hero = screen.getByText('Depuis plus de 20 ans');
-    const grid = screen.getByRole('region', { name: /Nos 8 spécialités visuelles/i });
+    const grid = screen.getByRole('region', { name: /spécialités et prestations/i });
     const services = screen.getByRole('region', { name: 'Nos prestations' });
     const about = screen.getByText(/Le salon, notre équipe/i);
     const insta = screen.getByText(/Rejoignez-nous sur @Tendanceattitud/i);

@@ -20,7 +20,7 @@ describe('HeroSection Component', () => {
     expect(images.length).toBeGreaterThanOrEqual(3);
     const srcs = images.map((img) => img.getAttribute('src'));
     expect(srcs.some((s) => s?.includes('acceuil 1') || s?.includes('acceuil%201') || s?.includes('nos blonds'))).toBe(true);
-    expect(srcs.some((s) => s?.includes('stephanie') || s?.includes('acceuil2') || s?.includes('hero-center'))).toBe(true);
+    expect(srcs.some((s) => s?.includes('coupe texturisante') || s?.includes('coupe%20texturisante') || s?.includes('stephanie') || s?.includes('acceuil2') || s?.includes('hero-center'))).toBe(true);
     expect(srcs.some((s) => s?.includes('acceuil boucle 2') || s?.includes('acceuil%20boucle%202') || s?.includes('coupe texturisante'))).toBe(true);
   });
 

@@ -48,7 +48,7 @@ export default function AboutSection() {
                 de la coiffure.
               </p>
               <p>
-                Aux côtés d&apos;<strong className="font-semibold text-white">Aurélie</strong> et
+                Aux côtés de <strong className="font-semibold text-white">Stéphanie</strong> et
                 d&apos;une équipe attentionnée, Nathalie vous accueille dans une atmosphère
                 chaleureuse, bienveillante et conviviale pour une parenthèse de beauté sur-mesure.
                 Notre salon maîtrise l&apos;accompagnement de toutes les textures capillaires :
@@ -78,7 +78,7 @@ export default function AboutSection() {
                 <div className="w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full bg-[#FFE88B] p-1.5 shadow-xl ring-4 ring-[#FFE88B]/40 relative transition-transform duration-300 group-hover:scale-105">
                   <div className="w-full h-full rounded-full overflow-hidden relative">
                     <Image
-                      src="/photos/stephanie.jpeg"
+                      src="/images/salon/team-v2.webp"
                       alt="Nathalie, fondatrice et experte de l'équipe Tendance Attitud"
                       fill
                       sizes="(max-width: 640px) 144px, (max-width: 768px) 176px, 192px"
@@ -97,13 +97,13 @@ export default function AboutSection() {
                 </p>
               </div>
 
-              {/* Member 2: Aurélie */}
+              {/* Member 2: Stéphanie */}
               <div className="flex flex-col items-center text-center group">
                 <div className="w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full bg-[#FFE88B] p-1.5 shadow-xl ring-4 ring-[#FFE88B]/40 relative transition-transform duration-300 group-hover:scale-105">
                   <div className="w-full h-full rounded-full overflow-hidden relative">
                     <Image
-                      src="/images/salon/team-v2.webp"
-                      alt="Aurélie, coiffeuse experte de l'équipe Tendance Attitud"
+                      src="/photos/stephanie.jpeg"
+                      alt="Stéphanie, coiffeuse experte de l'équipe Tendance Attitud"
                       fill
                       sizes="(max-width: 640px) 144px, (max-width: 768px) 176px, 192px"
                       className="object-cover object-center"
@@ -111,13 +111,13 @@ export default function AboutSection() {
                   </div>
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white tracking-wide mt-2">
-                  Aurélie
+                  Stéphanie
                 </h3>
                 <span className="text-xs uppercase tracking-wider text-[#FFE88B] font-semibold mt-1">
                   Coiffeuse Experte
                 </span>
                 <p className="text-xs sm:text-sm text-neutral-300 mt-2 max-w-[210px] leading-relaxed">
-                  Spécialiste des blonds lumineux, lissages soyeux et soins profonds régénérants Tokio Inkarami.
+                  40 ans d&apos;expérience dans l&apos;art de la coiffure, passionnée par l&apos;écoute, les coupes précises et la beauté naturelle de chaque chevelure.
                 </p>
               </div>
             </div>

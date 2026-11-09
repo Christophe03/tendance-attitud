@@ -27,6 +27,11 @@ export const PARTNERS: Partner[] = [
     description: 'Leader innovant des lissages sans formol, botox capillaire et soins au tanin.',
   },
   {
+    id: 'saryna-key',
+    name: 'Saryna Key',
+    description: "Soins d'exception au beurre de karité pur d'Afrique, riches en kératine naturelle et vitamines.",
+  },
+  {
     id: 'redken',
     name: 'Redken',
     description: 'Formules scientifiques avancées au pH acide (Acidic Bonding Concentrate).',
