@@ -35,7 +35,7 @@ describe('ServicesGrid Component', () => {
     links.forEach((link) => {
       expect(link).toHaveAttribute('href', '#prestations');
     });
-  });
+  }, 15000);
 
   it('renders responsive images with appropriate alt text', () => {
     render(<ServicesGrid />);

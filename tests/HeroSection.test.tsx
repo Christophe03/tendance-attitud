@@ -24,12 +24,12 @@ describe('HeroSection Component', () => {
     expect(srcs.some((s) => s?.includes('acceuil boucle 2') || s?.includes('acceuil%20boucle%202') || s?.includes('coupe texturisante'))).toBe(true);
   });
 
-  it('renders all reassurance bar items', () => {
+  it('renders all reassurance bar items in automatic ticker tracks', () => {
     render(<HeroSection />);
     expect(screen.getAllByText('Boucles').length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText('Lisses').length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText('Ondulés').length).toBeGreaterThanOrEqual(1);
-    expect(screen.getByText('Crépus')).toBeInTheDocument();
-    expect(screen.getByText('Frisés')).toBeInTheDocument();
+    expect(screen.getAllByText('Crépus').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText('Frisés').length).toBeGreaterThanOrEqual(1);
   });
 });
