@@ -7,11 +7,11 @@ describe('HeroSection Component', () => {
   it('renders script title, subtitles, and salon badge', () => {
     render(<HeroSection />);
     expect(screen.getAllByText(/Tous les types de cheveux/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getByText(/Depuis plus de 30 ans/i)).toBeInTheDocument();
+    expect(screen.getByText(/Depuis plus de 20 ans/i)).toBeInTheDocument();
     expect(
-      screen.getByText(/Notre expertise au service de vos cheveux raides ou bouclés\/crépus/i)
+      screen.getByText(/Notre expertise au service de vos cheveux lisses, bouclés et crépus/i)
     ).toBeInTheDocument();
-    expect(screen.getByText(/Salon de coiffure & brunch/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Salon de coiffure à Allauch/i).length).toBeGreaterThanOrEqual(1);
   });
 
   it('renders the 3 arched hero triptych images with proper attributes', () => {
@@ -26,9 +26,10 @@ describe('HeroSection Component', () => {
 
   it('renders all reassurance bar items', () => {
     render(<HeroSection />);
-    expect(screen.getByText('Diagnostic offert')).toBeInTheDocument();
-    expect(screen.getByText('Soin sur mesure')).toBeInTheDocument();
-    expect(screen.getByText('Devis personnalisé')).toBeInTheDocument();
-    expect(screen.getByText('Ambiance chaleureuse')).toBeInTheDocument();
+    expect(screen.getAllByText('Boucles').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText('Lisses').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText('Ondulés').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByText('Crépus')).toBeInTheDocument();
+    expect(screen.getByText('Frisés')).toBeInTheDocument();
   });
 });

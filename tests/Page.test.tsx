@@ -12,7 +12,7 @@ describe('HomePage Full Integration', () => {
 
     // 2. HeroSection (Tous les types de cheveux)
     expect(screen.getAllByText(/Tous les types de cheveux/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getByText('Depuis plus de 30 ans')).toBeInTheDocument();
+    expect(screen.getByText('Depuis plus de 20 ans')).toBeInTheDocument();
 
     // 3. ServicesGrid (8 visual specialties)
     expect(screen.getByRole('region', { name: /Nos 8 spécialités visuelles/i })).toBeInTheDocument();
@@ -43,7 +43,7 @@ describe('HomePage Full Integration', () => {
 
     // Verify DOM sequence matches Canva mockup order exactly
     const header = screen.getByRole('banner');
-    const hero = screen.getByText('Depuis plus de 30 ans');
+    const hero = screen.getByText('Depuis plus de 20 ans');
     const grid = screen.getByRole('region', { name: /Nos 8 spécialités visuelles/i });
     const services = screen.getByRole('region', { name: 'Nos prestations' });
     const about = screen.getByText(/Le salon, notre équipe/i);
