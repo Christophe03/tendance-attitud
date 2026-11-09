@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Alex_Brush, Playfair_Display, Montserrat } from 'next/font/google';
 import localFont from 'next/font/local';
 import { ThemeProvider } from '@/context/ThemeContext';
+import { FAQ_ITEMS } from '@/data/faq';
 import './globals.css';
 
 const bickhamScript = localFont({
@@ -362,40 +363,14 @@ const jsonLd = {
     {
       '@type': 'FAQPage',
       '@id': 'https://www.tendanceattitud.fr/#faq',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Où se trouve le salon de coiffure Tendance Attitud à Allauch ?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Le salon Tendance Attitud est situé au 44 avenue Salvador Allende, 13190 Allauch, au cœur d’Allauch Village, facilement accessible depuis Marseille et Plan-de-Cuques.',
-          },
+      mainEntity: FAQ_ITEMS.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: Array.isArray(item.answer) ? item.answer.join(' ') : item.answer,
         },
-        {
-          '@type': 'Question',
-          name: 'Comment réserver un rendez-vous chez Tendance Attitud ?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Vous pouvez prendre rendez-vous en ligne 24h/24 et 7j/7 directement sur Planity (https://www.planity.com/tendance-attitud-13190-allauch) ou par téléphone au 06 59 26 65 33.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Le salon est-il spécialisé dans les cheveux bouclés, frisés et crépus ?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Oui, Nathalie et son équipe sont expertes de la mise en valeur des textures naturelles : coupe sur cheveux texturés, diagnostic personnalisé, hydratation profonde et coiffage curly mèche à mèche.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Quels sont les bienfaits du soin Tokio Inkarami proposé au salon ?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Le soin Tokio Inkarami est un rituel japonais exclusif composé de plusieurs types de kératines et d’acides aminés qui fusionnent au cœur de la fibre capillaire pour restaurer instantanément force, souplesse et brillance miroir.',
-          },
-        },
-      ],
+      })),
     },
   ],
 };

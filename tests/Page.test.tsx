@@ -33,11 +33,15 @@ describe('HomePage Full Integration', () => {
     // 7. ReviewsSection (Des transformations capillaires)
     expect(screen.getByText(/Des transformations capillaires/i)).toBeInTheDocument();
 
-    // 8. ContactMapSection (Salon Tendance Attitud, Horaires, Carte)
+    // 8. FaqSection (Les réponses à vos questions)
+    expect(screen.getByRole('region', { name: /Foire aux questions/i })).toBeInTheDocument();
+    expect(screen.getByText(/Les réponses à vos questions/i)).toBeInTheDocument();
+
+    // 9. ContactMapSection (Salon Tendance Attitud, Horaires, Carte)
     expect(screen.getAllByText(/Salon Tendance Attitud/i)[0]).toBeInTheDocument();
     expect(screen.getByRole('region', { name: /Informations, horaires et accès au salon/i })).toBeInTheDocument();
 
-    // 9. Footer (Nos partenaires & mentions légales)
+    // 10. Footer (Nos partenaires & mentions légales)
     expect(screen.getByText(/Nos partenaires/i)).toBeInTheDocument();
     expect(screen.getByText(/MENTIONS LÉGALES/i)).toBeInTheDocument();
 
@@ -49,6 +53,7 @@ describe('HomePage Full Integration', () => {
     const about = screen.getByText(/Le salon, notre équipe/i);
     const insta = screen.getByText(/Rejoignez-nous sur @Tendanceattitud/i);
     const reviews = screen.getByText(/Des transformations capillaires/i);
+    const faq = screen.getByRole('region', { name: /Foire aux questions/i });
     const contact = screen.getByRole('region', { name: /Informations, horaires et accès au salon/i });
     const footer = screen.getByRole('contentinfo');
 
@@ -58,7 +63,8 @@ describe('HomePage Full Integration', () => {
     expect(services.compareDocumentPosition(about)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
     expect(about.compareDocumentPosition(insta)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
     expect(insta.compareDocumentPosition(reviews)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
-    expect(reviews.compareDocumentPosition(contact)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(reviews.compareDocumentPosition(faq)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(faq.compareDocumentPosition(contact)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
     expect(contact.compareDocumentPosition(footer)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
   });
 });

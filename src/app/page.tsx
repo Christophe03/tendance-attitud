@@ -6,6 +6,7 @@ import ServicesSection from '@/components/home/ServicesSection';
 import AboutSection from '@/components/home/AboutSection';
 import InstagramSection from '@/components/home/InstagramSection';
 import ReviewsSection from '@/components/home/ReviewsSection';
+import FaqSection from '@/components/home/FaqSection';
 import ContactMapSection from '@/components/home/ContactMapSection';
 import Footer from '@/components/layout/Footer';
 
@@ -21,6 +22,7 @@ export default function Home() {
           <AboutSection />
           <InstagramSection />
           <ReviewsSection />
+          <FaqSection />
           <ContactMapSection />
         </main>
         <Footer />
