@@ -126,17 +126,19 @@ export default function HeroSection() {
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4, ease: 'easeOut' }}
-          className="mt-3 sm:mt-4 w-full py-2.5 sm:py-3 px-2 sm:px-6 border-y border-[#EADFCB] dark:border-gold-500/20 bg-[#FFF9EA] dark:bg-[#1A2010] text-[#242B17] dark:text-[#FFE88B] shadow-sm rounded-none sm:rounded-lg overflow-x-auto"
+          transition={{ duration: 0.6, delay: 0.3, ease: 'easeOut' }}
+          className="mt-1 sm:mt-1.5 w-full py-2.5 sm:py-3.5 px-3 sm:px-6 md:px-8 border-y border-[#E8DEC8] dark:border-gold-500/25 bg-[#FFF9EA] dark:bg-[#1D2313] text-[#242B17] dark:text-[#FFE88B] shadow-sm rounded-b-xl sm:rounded-b-2xl overflow-x-auto no-scrollbar"
         >
-          <div className="flex items-center justify-between sm:justify-around gap-x-4 sm:gap-x-6 text-xs sm:text-sm font-semibold tracking-wide text-center min-w-max sm:min-w-0">
+          <div className="flex items-center justify-between gap-x-2 sm:gap-x-4 md:gap-x-6 text-[11px] sm:text-xs md:text-sm lg:text-base font-medium tracking-wide text-center min-w-max sm:min-w-0">
             {HAIR_TYPES.map((item, index) => (
               <span
                 key={`${item}-${index}`}
-                className="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap"
+                className="inline-flex items-center gap-1 sm:gap-1.5 md:gap-2 whitespace-nowrap shrink-0 sm:shrink"
               >
                 <Heart
-                  className="w-3.5 h-3.5 text-[#242B17] dark:text-[#FFE88B] stroke-[1.75]"
+                  className="w-3 h-3 sm:w-3.5 sm:h-3.5 md:w-4 md:h-4 text-[#242B17] dark:text-[#FFE88B] shrink-0"
+                  fill="none"
+                  strokeWidth={1.75}
                   aria-hidden="true"
                 />
                 <span>{item}</span>
