@@ -222,12 +222,12 @@ export default function ContactMapSection() {
           transition={{ duration: 0.6, delay: 0.15, ease: 'easeOut' }}
           className="lg:col-span-6 flex flex-col justify-center"
         >
-          <div className="relative w-full aspect-[4/3] sm:aspect-[16/11] lg:h-full lg:min-h-[520px] rounded-3xl overflow-hidden border border-[#EADFCB] dark:border-[#FFE88B]/30 shadow-xl dark:shadow-2xl bg-white dark:bg-[#1E2513] group">
+          <div className="relative w-full aspect-[4/3] sm:aspect-[16/11] lg:h-full min-h-[340px] sm:min-h-[420px] lg:min-h-[520px] rounded-3xl overflow-hidden border border-[#EADFCB] dark:border-[#FFE88B]/30 shadow-xl dark:shadow-2xl bg-white dark:bg-[#1E2513] group">
             {/* Interactive Google Map embed with Allauch Village Tendance Attitud */}
             <iframe
               title="Carte de localisation - Allauch Village Tendance Attitud, 44 avenue Salvador Allende"
               src="https://maps.google.com/maps?q=Tendance+Attitud%2C+44+Avenue+Salvador+Allende%2C+13190+Allauch&t=&z=16&ie=UTF8&iwloc=&output=embed"
-              className="w-full h-full min-h-[420px] lg:min-h-[520px] border-0"
+              className="w-full h-full min-h-[340px] sm:min-h-[420px] lg:min-h-[520px] border-0"
               loading="lazy"
               allowFullScreen
               referrerPolicy="no-referrer-when-downgrade"

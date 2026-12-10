@@ -11,10 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 1.0,
       images: [
-        `${baseUrl}/images/hero/hero-center-v2.webp`,
-        `${baseUrl}/images/hero/hero-left-v2.webp`,
-        `${baseUrl}/images/hero/hero-right-v2.webp`,
-        `${baseUrl}/images/salon/team-v2.webp`,
+        `${baseUrl}/photos/acceuil 1.jpeg`,
+        `${baseUrl}/photos/coupe texturisante.jpeg`,
+        `${baseUrl}/photos/acceuil boucle 2.jpeg`,
+        `${baseUrl}/photos/Photos de profil/fond.jpeg`,
       ],
     },
     {

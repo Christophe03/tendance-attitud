@@ -21,7 +21,7 @@ export default function AboutSection() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/45 to-black/55" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/75 lg:bg-gradient-to-r lg:from-black/65 lg:via-black/45 lg:to-black/55" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -57,7 +57,7 @@ export default function AboutSection() {
           >
             {/* Member 1: Nathalie */}
             <div className="flex flex-col items-center text-center group">
-              <div className="w-56 sm:w-60 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
+              <div className="w-44 sm:w-56 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
                 <Image
                   src="/photos/Photos de profil/Image-prodil-site-tendanceattitud/1.png"
                   alt="Nathalie, coloriste experte de l'équipe Tendance Attitud"
@@ -82,7 +82,7 @@ export default function AboutSection() {
 
             {/* Member 2: Stéphanie */}
             <div className="flex flex-col items-center text-center group">
-              <div className="w-56 sm:w-60 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
+              <div className="w-44 sm:w-56 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
                 <Image
                   src="/photos/Photos de profil/Image-prodil-site-tendanceattitud/2.png"
                   alt="Stéphanie, coiffeuse experte de l'équipe Tendance Attitud"

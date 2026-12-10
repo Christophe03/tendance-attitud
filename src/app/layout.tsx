@@ -169,6 +169,20 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: '/',
+    languages: {
+      'fr-FR': '/',
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
   openGraph: {
     title: 'Tendance Attitud | Salon de Coiffure à Allauch (13190) — Boucles & Lissage',
@@ -243,15 +257,52 @@ const jsonLd = {
       areaServed: [
         { '@type': 'City', name: 'Allauch' },
         { '@type': 'City', name: 'Plan-de-Cuques' },
-        { '@type': 'City', name: 'Marseille 13e' },
+        { '@type': 'City', name: 'Aubagne' },
+        { '@type': 'City', name: 'Marseille 11e' },
         { '@type': 'City', name: 'Marseille 12e' },
+        { '@type': 'City', name: 'Marseille 13e' },
         { '@type': 'Place', name: 'Château-Gombert' },
         { '@type': 'Place', name: 'Les Trois-Lucs' },
+        { '@type': 'Place', name: 'La Valentine' },
+      ],
+      founder: {
+        '@type': 'Person',
+        name: 'Nathalie',
+        jobTitle: 'Fondatrice & Coloriste Experte Certifiée',
+        description:
+          "Plus de 30 ans d'expérience, ancienne coiffeuse ambassadrice Mizani et formatrice Redken Artist.",
+      },
+      employee: [
+        {
+          '@type': 'Person',
+          name: 'Nathalie',
+          jobTitle: 'Coloriste Experte Certifiée',
+        },
+        {
+          '@type': 'Person',
+          name: 'Stéphanie',
+          jobTitle: 'Coiffeuse Experte — Spécialiste Balayage & Mèches',
+        },
+      ],
+      knowsAbout: [
+        'Cheveux bouclés et ondulés',
+        'Cheveux crépus et texturés',
+        'Lissage brésilien et lissage au tanin',
+        'Soin réparateur Tokio Inkarami',
+        'Balayage et coloration personnalisée',
+        'Coupe à sec et coupe texturisante',
+      ],
+      brand: [
+        { '@type': 'Brand', name: 'Capillum' },
+        { '@type': 'Brand', name: "L'Oréal Professionnel" },
+        { '@type': 'Brand', name: 'ghd' },
+        { '@type': 'Brand', name: 'Redken' },
+        { '@type': 'Brand', name: 'Tokio Inkarami' },
       ],
       aggregateRating: {
         '@type': 'AggregateRating',
         ratingValue: '5.0',
-        reviewCount: '142',
+        reviewCount: '200',
         bestRating: '5',
         worstRating: '1',
       },
@@ -341,6 +392,8 @@ const jsonLd = {
       },
       sameAs: [
         'https://www.instagram.com/tendanceattitud/',
+        'https://www.facebook.com/TendanceAttitude/?locale=fr_FR',
+        'https://www.tiktok.com/@tendanceattitud',
         'https://www.planity.com/tendance-attitud-13190-allauch',
       ],
       potentialAction: {

@@ -32,7 +32,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: 'easeOut' }}
-              className="group relative h-[380px] sm:h-[480px] md:h-[580px] lg:h-[640px] rounded-t-[70px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/60 dark:border-gold-500/25 shadow-2xl shadow-black/40 dark:shadow-black/70 bg-olive-900"
+              className="group relative h-[320px] sm:h-[460px] md:h-[560px] lg:h-[640px] rounded-t-[56px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/60 dark:border-gold-500/25 shadow-2xl shadow-black/40 dark:shadow-black/70 bg-olive-900"
             >
               <Image
                 src="/photos/acceuil 1.jpeg"
@@ -51,7 +51,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
-              className="group relative h-[380px] sm:h-[480px] md:h-[580px] lg:h-[640px] rounded-t-[70px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/80 dark:border-gold-400/40 shadow-2xl shadow-black/50 dark:shadow-black/80 bg-olive-900"
+              className="group relative h-[320px] sm:h-[460px] md:h-[560px] lg:h-[640px] rounded-t-[56px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/80 dark:border-gold-400/40 shadow-2xl shadow-black/50 dark:shadow-black/80 bg-olive-900"
             >
               <Image
                 src="/photos/coupe texturisante.jpeg"
@@ -70,7 +70,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2, ease: 'easeOut' }}
-              className="group relative h-[380px] sm:h-[480px] md:h-[580px] lg:h-[640px] rounded-t-[70px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/60 dark:border-gold-500/25 shadow-2xl shadow-black/40 dark:shadow-black/70 bg-olive-900"
+              className="group relative h-[320px] sm:h-[460px] md:h-[560px] lg:h-[640px] rounded-t-[56px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/60 dark:border-gold-500/25 shadow-2xl shadow-black/40 dark:shadow-black/70 bg-olive-900"
             >
               <Image
                 src="/photos/acceuil boucle 2.jpeg"
@@ -92,30 +92,30 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: 'easeOut' }}
-              className="w-full max-w-3xl flex flex-col items-center justify-center space-y-1 sm:space-y-2 md:space-y-3"
+              className="w-full max-w-5xl flex flex-col items-center justify-center space-y-1 sm:space-y-1.5 md:space-y-2"
             >
               {/* Line 1: Script Title "Tous les types de cheveux" */}
               <h1 className="w-full">
                 <span className="sr-only">
                   Salon de coiffure à Allauch - Tous les types de cheveux
                 </span>
-                <span className="block font-luxurious text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-[#FFE88B] drop-shadow-[0_4px_22px_rgba(0,0,0,0.95)] leading-tight select-none px-2">
+                <span className="block font-luxurious text-[26px] sm:text-5xl md:text-6xl lg:text-7xl xl:text-[82px] text-[#FFE88B] drop-shadow-[0_4px_22px_rgba(0,0,0,0.95)] leading-tight select-none px-2 md:whitespace-nowrap">
                   Tous les types de cheveux
                 </span>
               </h1>
 
               {/* Line 2: "Depuis plus de 20 ans" */}
-              <p className="font-times-cond font-bold text-lg sm:text-2xl md:text-3xl lg:text-4xl text-[#FFE88B] drop-shadow-[0_2px_14px_rgba(0,0,0,0.95)] tracking-normal select-none">
+              <p className="font-times-cond font-bold text-base sm:text-xl md:text-2xl lg:text-[28px] text-[#FFE88B] drop-shadow-[0_2px_14px_rgba(0,0,0,0.95)] tracking-normal select-none">
                 Depuis plus de 20 ans
               </p>
 
               {/* Line 3: "Notre expertise au service de vos cheveux lisses, bouclés et crépus" */}
-              <p className="font-aileron font-semibold text-xs sm:text-base md:text-lg lg:text-xl text-[#FFF8D6] drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] max-w-2xl mx-auto leading-snug select-none px-2">
+              <p className="font-aileron font-bold text-[11px] sm:text-sm md:text-base lg:text-[18px] text-[#FFE88B] drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] mx-auto leading-snug select-none px-2 md:whitespace-nowrap">
                 Notre expertise au service de vos cheveux lisses, bouclés et crépus
               </p>
 
               {/* Line 4: "Salon de coiffure à Allauch" */}
-              <p className="pt-1 sm:pt-2 font-times-cond font-bold text-xl sm:text-3xl md:text-4xl lg:text-5xl text-[#FFE88B] drop-shadow-[0_2px_18px_rgba(0,0,0,0.95)] tracking-wide select-none">
+              <p className="pt-3 sm:pt-4 md:pt-6 font-times-cond font-bold text-lg sm:text-2xl md:text-3xl lg:text-[34px] text-[#FFE88B] drop-shadow-[0_2px_18px_rgba(0,0,0,0.95)] tracking-wide select-none">
                 Salon de coiffure à Allauch
               </p>
             </motion.div>

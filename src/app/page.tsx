@@ -13,7 +13,7 @@ import Footer from '@/components/layout/Footer';
 export default function Home() {
   return (
     <ThemeProvider>
-      <div className="min-h-screen bg-[#FAF8F5] dark:bg-[#242B17] text-[#242B17] dark:text-[#FDFBF7] transition-colors duration-300 selection:bg-[#FFE88B] selection:text-[#242B17]">
+      <div className="min-h-screen overflow-x-hidden bg-[#FAF8F5] dark:bg-[#242B17] text-[#242B17] dark:text-[#FDFBF7] transition-colors duration-300 selection:bg-[#FFE88B] selection:text-[#242B17]">
         <Header />
         <main id="main-content">
           <HeroSection />

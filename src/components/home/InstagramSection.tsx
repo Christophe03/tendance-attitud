@@ -111,7 +111,7 @@ export default function InstagramSection() {
           rel="noopener noreferrer"
           className="inline-block group focus:outline-none focus:ring-2 focus:ring-[#CBA338] dark:focus:ring-[#FFE88B] focus:ring-offset-4 rounded-lg"
         >
-          <h2 className="font-luxurious text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-[#CBA338] dark:text-[#FFE88B] transition-transform duration-300 group-hover:scale-105 tracking-wide leading-tight sm:leading-snug py-2 [text-shadow:_0_0_1px_rgba(255,232,139,0.8)]">
+          <h2 className="font-luxurious text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-[#CBA338] dark:text-[#FFE88B] transition-transform duration-300 group-hover:scale-105 tracking-wide leading-tight sm:leading-snug py-2 [text-shadow:_0_0_1px_rgba(255,232,139,0.8)]">
             <LetterReveal text="Rejoignez-nous sur @Tendanceattitud" stagger={0.035} />
           </h2>
         </a>
