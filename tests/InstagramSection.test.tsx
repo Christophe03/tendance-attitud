@@ -18,7 +18,7 @@ describe('InstagramSection Component', () => {
     // Facebook social link badge
     const facebookLink = screen.getByRole('link', { name: /facebook/i });
     expect(facebookLink).toBeInTheDocument();
-    expect(facebookLink).toHaveAttribute('href', 'https://www.facebook.com/tendanceattitud');
+    expect(facebookLink).toHaveAttribute('href', 'https://www.facebook.com/TendanceAttitude/?locale=fr_FR');
     expect(facebookLink).toHaveAttribute('target', '_blank');
     expect(facebookLink).toHaveAttribute('rel', 'noopener noreferrer');
 
@@ -28,6 +28,13 @@ describe('InstagramSection Component', () => {
     expect(instagramLinks[0]).toHaveAttribute('href', 'https://www.instagram.com/tendanceattitud/');
     expect(instagramLinks[0]).toHaveAttribute('target', '_blank');
     expect(instagramLinks[0]).toHaveAttribute('rel', 'noopener noreferrer');
+
+    // TikTok social link badge
+    const tiktokLink = screen.getByRole('link', { name: /tiktok/i });
+    expect(tiktokLink).toBeInTheDocument();
+    expect(tiktokLink).toHaveAttribute('href', 'https://www.tiktok.com/@tendanceattitud');
+    expect(tiktokLink).toHaveAttribute('target', '_blank');
+    expect(tiktokLink).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
   it('renders 3 cards layout: photo card 1, video reel card 2, photo card 3', () => {

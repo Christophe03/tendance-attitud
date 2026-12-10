@@ -58,7 +58,7 @@ const SPECIALTIES: Specialty[] = [
   {
     id: 'tresses',
     title: 'Tresses',
-    image: '/photos/IMG_1508.jpeg',
+    image: '/photos/tresses.jpeg',
     alt: 'Tresses et nattes artistiques professionnelles',
   },
   {
@@ -116,8 +116,8 @@ export default function ServicesGrid() {
       </div>
 
       {/* Personalized diagnostic advice note */}
-      <p className="text-sm sm:text-base text-center italic text-[#5A6547] dark:text-[#D5DECA] mt-8 max-w-2xl mx-auto px-4">
-        N&apos;hésitez pas à faire un diagnostic personnalisé auprès de votre coiffeur pour un résultat adapté à votre style.
+      <p className="text-sm sm:text-base text-center italic text-[#5A6547] dark:text-[#D5DECA] mt-8 max-w-5xl md:whitespace-nowrap mx-auto px-4">
+        Sublimez vos cheveux grâce à des conseils professionnels et des soins adaptés à leur nature.
       </p>
     </section>
   );

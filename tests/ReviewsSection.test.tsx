@@ -13,10 +13,11 @@ describe('ReviewsSection Component', () => {
         name: /Des transformations capillaires, des cheveux sublimés et surtout : des clients satisfaits/i,
       })
     ).toBeInTheDocument();
+    expect(screen.getByText(/\+\s*200 avis :/i)).toBeInTheDocument();
     expect(
-      screen.getByText(/\+ 200 avis : merci pour votre confiance et votre fidélité/i)
+      screen.getByText(/merci pour votre confiance et votre fidélité/i)
     ).toBeInTheDocument();
-    expect(screen.getByText(/Vous nous faites confiance/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Vous nous faites confiance/i)).not.toBeInTheDocument();
   });
 
   it('renders 2 before / after transformation cards with Avant and Après badges', () => {
@@ -50,6 +51,7 @@ describe('ReviewsSection Component', () => {
     ).toBeInTheDocument();
   });
 
+  /* Carousel temporairement commenté dans ReviewsSection.tsx
   it('renders customer reviews carousel with rating, author, date and comment', () => {
     render(<ReviewsSection />);
     expect(screen.getByText(/5,0 ★/i)).toBeInTheDocument();
@@ -100,4 +102,5 @@ describe('ReviewsSection Component', () => {
 
     expect(screen.getByText(new RegExp(REVIEWS[2].comment, 'i'))).toBeInTheDocument();
   });
+  */
 });

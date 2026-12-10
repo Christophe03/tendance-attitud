@@ -39,6 +39,9 @@ export interface Partner {
   name: string;
   description?: string;
   logo?: string;
+  logoLight?: string;
+  logoDark?: string;
+  logoBg?: 'light' | 'dark';
 }
 
 export interface SalonInfo {
@@ -53,6 +56,14 @@ export interface SalonInfo {
   phone: string;
   phoneRaw: string;
   instagram: {
+    handle: string;
+    url: string;
+  };
+  facebook?: {
+    handle: string;
+    url: string;
+  };
+  tiktok?: {
     handle: string;
     url: string;
   };

@@ -39,9 +39,23 @@ function FacebookIcon({ className = 'w-5 h-5' }: { className?: string }) {
   );
 }
 
+function TikTokIcon({ className = 'w-5 h-5' }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+    </svg>
+  );
+}
+
 export default function InstagramSection() {
   const instagramUrl = SALON_INFO?.instagram?.url ?? 'https://www.instagram.com/tendanceattitud/';
-  const facebookUrl = 'https://www.facebook.com/tendanceattitud';
+  const facebookUrl = SALON_INFO?.facebook?.url ?? 'https://www.facebook.com/TendanceAttitude/?locale=fr_FR';
+  const tiktokUrl = SALON_INFO?.tiktok?.url ?? 'https://www.tiktok.com/@tendanceattitud';
 
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -124,6 +138,17 @@ export default function InstagramSection() {
           >
             <InstagramIcon className="w-5 h-5 text-[#E4405F] transition-transform duration-300 group-hover:scale-110" />
             <span>tendanceattitud</span>
+          </a>
+
+          <a
+            href={tiktokUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Rejoignez Tendance Attitud sur TikTok"
+            className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-[#EADFCB] dark:border-gold-400/30 bg-white/90 dark:bg-olive-900/90 text-olive-900 dark:text-gold-200 hover:text-[#CBA338] dark:hover:text-[#FFE88B] hover:border-[#CBA338] dark:hover:border-gold-400 shadow-sm hover:shadow-md transition-all duration-300 font-medium text-sm sm:text-base group"
+          >
+            <TikTokIcon className="w-5 h-5 text-[#242B17] dark:text-white transition-transform duration-300 group-hover:scale-110" />
+            <span>@tendanceattitud</span>
           </a>
         </div>
       </motion.div>

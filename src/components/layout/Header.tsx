@@ -41,7 +41,7 @@ export default function Header() {
     <header
       className={`sticky top-0 z-50 backdrop-blur-md transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#FAF8F5]/95 dark:bg-[#242B17]/98 shadow-md border-b border-[#EADFCB] dark:border-gold-500/20'
+          ? 'bg-[#FAF8F5]/95 dark:bg-[#242B17]/95 shadow-md border-b border-[#EADFCB] dark:border-gold-500/20'
           : 'bg-[#FAF8F5]/85 dark:bg-[#242B17]/90 border-b border-[#EADFCB]/50 dark:border-gold-500/10'
       }`}
     >

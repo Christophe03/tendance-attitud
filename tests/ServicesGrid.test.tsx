@@ -23,7 +23,7 @@ describe('ServicesGrid Component', () => {
     render(<ServicesGrid />);
     expect(
       screen.getByText(
-        /N'hésitez pas à faire un diagnostic personnalisé auprès de votre coiffeur pour un résultat adapté à votre style\./i
+        /Sublimez vos cheveux grâce à des conseils professionnels et des soins adaptés à leur nature\./i
       )
     ).toBeInTheDocument();
   });

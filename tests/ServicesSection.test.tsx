@@ -5,13 +5,13 @@ import { describe, it, expect } from 'vitest';
 import ServicesSection from '../src/components/home/ServicesSection';
 
 describe('ServicesSection Component', () => {
-  it('renders intro banner with promotional badge, script title, explanatory copy and diagnostic CTA', () => {
+  it('renders intro banner with title, explanatory copy and diagnostic CTA', () => {
     render(<ServicesSection />);
     expect(screen.getByText('Nos prestations')).toBeInTheDocument();
-    expect(screen.getByText('1 service de coiffure offert !')).toBeInTheDocument();
+    expect(screen.getByText(/Informations pratiques :/i)).toBeInTheDocument();
     expect(screen.getByText(/diagnostic capillaire gratuit/i)).toBeInTheDocument();
 
-    const diagnosticCta = screen.getByText('Un diagnostic personnalisé et certifié');
+    const diagnosticCta = screen.getByText('Un diagnostic personnalisé offert');
     expect(diagnosticCta).toBeInTheDocument();
     expect(diagnosticCta.closest('a')).toHaveAttribute(
       'href',
@@ -19,6 +19,7 @@ describe('ServicesSection Component', () => {
     );
   });
 
+  /* Boutons circulaires temporairement commentés dans ServicesSection.tsx
   it('renders all 4 category circular buttons', () => {
     render(<ServicesSection />);
     expect(screen.getByText('BOUCLES')).toBeInTheDocument();
@@ -26,6 +27,7 @@ describe('ServicesSection Component', () => {
     expect(screen.getByText('CRÉPUS')).toBeInTheDocument();
     expect(screen.getByText('ONDULATIONS')).toBeInTheDocument();
   });
+  */
 
   it('displays category title and subtitle above pricing list', () => {
     render(<ServicesSection />);
@@ -35,6 +37,7 @@ describe('ServicesSection Component', () => {
     ).toBeInTheDocument();
   });
 
+  /* Boutons circulaires temporairement commentés dans ServicesSection.tsx
   it('switches category services when clicking LISSAGE tab', async () => {
     render(<ServicesSection />);
     const lissageBtn = screen.getByText('LISSAGE').closest('button')!;
@@ -44,6 +47,7 @@ describe('ServicesSection Component', () => {
     expect(screen.getByText(/LISSAGE BRÉSILIEN & AU TANIN/i)).toBeInTheDocument();
     expect(screen.getByText(/Lissage Français \/ Tanin Cheveux Courts/i)).toBeInTheDocument();
   });
+  */
 
   it('displays Choisir buttons linking to Planity', () => {
     render(<ServicesSection />);

@@ -22,7 +22,7 @@ export default function Home() {
           <AboutSection />
           <InstagramSection />
           <ReviewsSection />
-          <FaqSection />
+          {/* <FaqSection /> */}
           <ContactMapSection />
         </main>
         <Footer />

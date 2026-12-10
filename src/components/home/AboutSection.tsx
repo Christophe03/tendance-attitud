@@ -12,131 +12,96 @@ export default function AboutSection() {
       aria-label="Le salon, notre équipe"
       className="bg-[#242B17] text-white py-16 sm:py-24 my-10 relative overflow-hidden"
     >
-      {/* Background ambient salon interior texture with deep dark overlay */}
-      <div className="absolute inset-0 z-0 pointer-events-none opacity-10 mix-blend-luminosity">
+      {/* Background salon interior photo with subtle dark scrim for readability */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/salon/interior-v2.webp"
+          src="/photos/Photos de profil/fond.jpeg"
           alt="Intérieur chaleureux et moderne du salon de coiffure Tendance Attitud à Allauch"
           fill
           sizes="100vw"
-          className="object-cover object-center filter blur-[1px]"
+          className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-[#242B17]/85" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/45 to-black/55" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left Column: Heading and presentation text */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="lg:col-span-6 flex flex-col justify-center"
+            className="lg:col-span-5 flex flex-col justify-center lg:pt-4"
           >
             {/* Gold Serif Heading */}
-            <h2 className="font-times-cond text-4xl sm:text-5xl lg:text-6xl text-[#FFE88B] font-bold leading-tight mb-6">
+            <h2 className="font-times-cond text-4xl sm:text-5xl lg:text-6xl text-[#FFE88B] font-bold leading-tight mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]">
               <LetterReveal text={"Le salon, notre\néquipe"} stagger={0.035} />
             </h2>
 
             {/* Description Copy */}
-            <div className="space-y-4 text-sm sm:text-base lg:text-lg text-white/90 leading-relaxed font-normal">
-              <p>
-                Fondé et animé avec passion par{' '}
-                <strong className="font-semibold text-white">Nathalie</strong>, le salon{' '}
-                <strong className="font-bold text-[#FFE88B]">Tendance Attitud</strong> à Allauch
-                est le fruit de plus de 30 années d&apos;expérience et de dévouement à l&apos;art
-                de la coiffure.
-              </p>
-              <p>
-                Aux côtés de <strong className="font-semibold text-white">Stéphanie</strong> et
-                d&apos;une équipe attentionnée, Nathalie vous accueille dans une atmosphère
-                chaleureuse, bienveillante et conviviale pour une parenthèse de beauté sur-mesure.
-                Notre salon maîtrise l&apos;accompagnement de toutes les textures capillaires :
-                du lissage brésilien soyeux haute précision à la révélation des boucles
-                naturelles, sans oublier les protocoles de soin d&apos;exception tels que le rituel{' '}
-                <span className="text-[#FFE88B] font-semibold">Tokio Inkarami</span>.
-              </p>
-              <p>
-                Chaque prestation s&apos;appuie sur un diagnostic personnalisé approfondi et des
-                conseils d&apos;experts pour sublimer votre style tout en préservant durablement la
-                santé et la vitalité de vos cheveux.
-              </p>
-            </div>
+            <p className="text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed font-normal drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]">
+              Depuis 20 ans, Tendance Attitude cultive une même passion : sublimer toutes les
+              textures de cheveux, des plus lisses aux plus bouclées et crépus. Notre équipe vous
+              accueille dans un cadre familial et chaleureux, où chaque cliente bénéficie d&apos;une
+              attention personnalisée. Ici, toutes les générations se retrouvent autour d&apos;une
+              même envie : se sentir bien et révéler la beauté de leurs cheveux.
+            </p>
           </motion.div>
 
-          {/* Right Column: Circular Member Portraits + Ambient Salon Card */}
+          {/* Right Column: Team Member Portraits & Bios */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15, ease: 'easeOut' }}
-            className="lg:col-span-6 flex flex-col items-center justify-center space-y-8"
+            className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-8 items-start"
           >
-            {/* Circular Member Portraits */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-6 w-full max-w-lg mx-auto justify-items-center">
-              {/* Member 1: Nathalie */}
-              <div className="flex flex-col items-center text-center group">
-                <div className="w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full bg-[#FFE88B] p-1.5 shadow-xl ring-4 ring-[#FFE88B]/40 relative transition-transform duration-300 group-hover:scale-105">
-                  <div className="w-full h-full rounded-full overflow-hidden relative">
-                    <Image
-                      src="/images/salon/team-v2.webp"
-                      alt="Nathalie, fondatrice et experte de l'équipe Tendance Attitud"
-                      fill
-                      sizes="(max-width: 640px) 144px, (max-width: 768px) 176px, 192px"
-                      className="object-cover object-center"
-                    />
-                  </div>
-                </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-white tracking-wide mt-2">
-                  Nathalie
-                </h3>
-                <span className="text-xs uppercase tracking-wider text-[#FFE88B] font-semibold mt-1">
-                  Fondatrice & Experte Capillaire
-                </span>
-                <p className="text-xs sm:text-sm text-neutral-300 mt-2 max-w-[210px] leading-relaxed">
-                  Plus de 30 ans de passion, experte en diagnostics sur-mesure et valorisation de toutes les textures de cheveux.
-                </p>
+            {/* Member 1: Nathalie */}
+            <div className="flex flex-col items-center text-center group">
+              <div className="w-56 sm:w-60 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
+                <Image
+                  src="/photos/Photos de profil/Image-prodil-site-tendanceattitud/1.png"
+                  alt="Nathalie, coloriste experte de l'équipe Tendance Attitud"
+                  fill
+                  sizes="(max-width: 640px) 224px, 256px"
+                  className="object-contain object-bottom drop-shadow-[0_8px_20px_rgba(0,0,0,0.45)]"
+                />
               </div>
-
-              {/* Member 2: Stéphanie */}
-              <div className="flex flex-col items-center text-center group">
-                <div className="w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full bg-[#FFE88B] p-1.5 shadow-xl ring-4 ring-[#FFE88B]/40 relative transition-transform duration-300 group-hover:scale-105">
-                  <div className="w-full h-full rounded-full overflow-hidden relative">
-                    <Image
-                      src="/photos/stephanie.jpeg"
-                      alt="Stéphanie, coiffeuse experte de l'équipe Tendance Attitud"
-                      fill
-                      sizes="(max-width: 640px) 144px, (max-width: 768px) 176px, 192px"
-                      className="object-cover object-center"
-                    />
-                  </div>
-                </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-white tracking-wide mt-2">
-                  Stéphanie
-                </h3>
-                <span className="text-xs uppercase tracking-wider text-[#FFE88B] font-semibold mt-1">
-                  Coiffeuse Experte
-                </span>
-                <p className="text-xs sm:text-sm text-neutral-300 mt-2 max-w-[210px] leading-relaxed">
-                  40 ans d&apos;expérience dans l&apos;art de la coiffure, passionnée par l&apos;écoute, les coupes précises et la beauté naturelle de chaque chevelure.
-                </p>
-              </div>
+              <h3 className="text-base sm:text-lg font-bold text-[#FFE88B] tracking-wide drop-shadow-[0_1px_6px_rgba(0,0,0,0.7)]">
+                Nathalie - coloriste experte
+              </h3>
+              <p className="text-xs sm:text-sm text-white/95 mt-2.5 leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.75)]">
+                Forte de plus de 30 ans d&apos;expérience, Nathalie est coloriste experte certifiée.
+                Forte de son expérience acquise durant dix années en tant que coiffeuse
+                ambassadrice Mizani et de son parcours de formatrice Redken Artist, elle met son
+                savoir-faire au service de toutes les textures et de toutes les envies. Passionnée
+                par la diversité des cheveux, elle accorde une place essentielle à l&apos;écoute et
+                au conseil pour proposer à chaque cliente un accompagnement sur mesure, toujours
+                avec attention et bienveillance.
+              </p>
             </div>
 
-            {/* Ambient Salon Interior Card */}
-            <div className="w-full max-w-md relative rounded-2xl overflow-hidden border border-[#FFE88B]/30 shadow-2xl aspect-[16/8] group">
-              <Image
-                src="/images/salon/interior-v2.webp"
-                alt="Intérieur moderne du salon de coiffure Tendance Attitud à Allauch"
-                fill
-                sizes="(max-width: 640px) 100vw, 448px"
-                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex items-end p-3.5">
-                <div className="text-xs sm:text-sm font-medium text-white/95 flex items-center space-x-2">
-                  <span className="w-2 h-2 rounded-full bg-[#FFE88B] animate-pulse" />
-                  <span>Le salon à Allauch • Convivialité, écoute & détente</span>
-                </div>
+            {/* Member 2: Stéphanie */}
+            <div className="flex flex-col items-center text-center group">
+              <div className="w-56 sm:w-60 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
+                <Image
+                  src="/photos/Photos de profil/Image-prodil-site-tendanceattitud/2.png"
+                  alt="Stéphanie, coiffeuse experte de l'équipe Tendance Attitud"
+                  fill
+                  sizes="(max-width: 640px) 224px, 256px"
+                  className="object-contain object-bottom drop-shadow-[0_8px_20px_rgba(0,0,0,0.45)]"
+                />
               </div>
+              <h3 className="text-base sm:text-lg font-bold text-[#FFE88B] tracking-wide drop-shadow-[0_1px_6px_rgba(0,0,0,0.7)]">
+                Stéphanie - l&apos;expérience et la bonne humeur
+              </h3>
+              <p className="text-xs sm:text-sm text-white/95 mt-2.5 leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.75)]">
+                Avec 45 ans d&apos;expérience, Stéphanie partage toujours la même passion pour son
+                métier et le plaisir de satisfaire toutes les générations. Spécialiste des
+                balayages et des mèches, elle aime mettre son expertise au service de résultats
+                lumineux et personnalisés. Et parce qu&apos;un beau moment au salon passe aussi par
+                le sourire, Stéphanie apporte chaque jour son humour et sa bonne humeur, pour une
+                ambiance conviviale qui fait du bien.
+              </p>
             </div>
           </motion.div>
         </div>

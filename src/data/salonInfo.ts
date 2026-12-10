@@ -15,6 +15,14 @@ export const SALON_INFO: SalonInfo = {
     handle: '@tendanceattitud',
     url: 'https://www.instagram.com/tendanceattitud/',
   },
+  facebook: {
+    handle: 'TendanceAttitude',
+    url: 'https://www.facebook.com/TendanceAttitude/?locale=fr_FR',
+  },
+  tiktok: {
+    handle: '@tendanceattitud',
+    url: 'https://www.tiktok.com/@tendanceattitud',
+  },
   bookingUrl: 'https://www.planity.com/tendance-attitud-13190-allauch',
   openingHours: [
     { day: 'LUNDI', hours: '09H - 18H', isClosed: false, openHour: 9, openMin: 0, closeHour: 18, closeMin: 0 },

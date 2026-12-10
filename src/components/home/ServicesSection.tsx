@@ -30,26 +30,38 @@ export default function ServicesSection() {
     <section
       id="prestations"
       aria-label="Nos prestations"
-      className="relative w-full max-w-6xl mx-auto px-4 py-12 sm:py-20"
+      className="relative w-full py-12 sm:py-20"
     >
-      {/* Intro Banner */}
-      <div className="bg-[#FFF9EE] dark:bg-[#1A2010] border border-[#EADFCB]/80 dark:border-gold-500/20 rounded-3xl p-6 sm:p-10 text-center mb-10 shadow-sm">
-        {/* Badge / Tag */}
-        <div>
-          <span className="inline-block bg-[#242B17] text-[#FFE88B] dark:bg-[#FFE88B] dark:text-[#242B17] px-4 py-1 rounded-full text-xs sm:text-sm font-bold tracking-wider mb-4">
-            1 service de coiffure offert !
+      {/* Intro Banner matching mockup - full viewport width */}
+      <div className="w-full bg-[#FFF6E3] dark:bg-[#1A2010] border-y border-[#EADFCB]/80 dark:border-gold-500/20 py-10 sm:py-12 px-4 sm:px-8 text-center mb-10">
+        <div className="max-w-5xl mx-auto">
+        {/* Mixed Sans + Script title: "Nos prestations" */}
+        <h2 className="flex items-baseline justify-center gap-2 mb-4 leading-tight">
+          <span className="font-sans font-bold text-lg sm:text-xl md:text-2xl text-[#242B17] dark:text-[#FDFBF7]">
+            Nos
           </span>
-        </div>
-
-        {/* Script title */}
-        <h2 className="font-luxurious text-6xl sm:text-7xl md:text-8xl text-[#CBA338] dark:text-[#FFE88B] mb-4 leading-tight">
-          Nos prestations
+          <span className="font-luxurious text-5xl sm:text-6xl md:text-7xl text-[#1A1A1A] dark:text-[#FFE88B] [text-shadow:1px_1px_0_#CBA338] dark:[text-shadow:none]">
+            prestations
+          </span>
+          <span className="sr-only">Nos prestations</span>
         </h2>
 
         {/* Explanatory copy */}
-        <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed mb-6 font-normal">
-          Chaque prestation débute par un diagnostic capillaire gratuit afin de vous prodiguer un soin ciblé adapté à vos cheveux. Nous vous invitons à choisir la formule qui vous convient le mieux selon vos envies (prestations à la carte ou formules avec diagnostic et conseils personnalisés). Vous profiterez par ailleurs de boissons offertes tout au long de votre rendez-vous.
-        </p>
+        <div className="text-xs sm:text-sm md:text-[15px] text-[#242B17]/90 dark:text-gray-300 max-w-4xl mx-auto leading-relaxed mb-7 font-normal space-y-1">
+          <p>Informations pratiques :</p>
+          <p>
+            Chaque prestation débute par un{' '}
+            <strong className="font-bold text-[#242B17] dark:text-white">
+              diagnostic capillaire gratuit
+            </strong>
+            , suivi d&apos;un devis personnalisé établi avant toute intervention.
+          </p>
+          <p>
+            Vous avez une demande particulière ou souhaitez bénéficier de conseils adaptés à vos
+            cheveux ? Prenez rendez-vous pour un diagnostic gratuit de 15 minutes. Nous prendrons
+            le temps d&apos;échanger sur vos envies et vos besoins.
+          </p>
+        </div>
 
         {/* CTA Button */}
         <div>
@@ -57,14 +69,15 @@ export default function ServicesSection() {
             href={SALON_INFO.bookingUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center bg-[#242B17] hover:bg-[#394326] text-[#FFE88B] dark:bg-[#FFE88B] dark:hover:bg-[#f6de76] dark:text-[#242B17] px-6 py-3 rounded-full text-xs sm:text-sm font-bold tracking-wide transition-colors shadow-sm hover:shadow cursor-pointer"
+            className="inline-flex items-center justify-center bg-[#3A3408] hover:bg-[#4D450B] text-white dark:bg-[#FFE88B] dark:hover:bg-[#f6de76] dark:text-[#242B17] px-6 py-2.5 rounded-lg text-sm sm:text-base font-medium tracking-wide transition-colors shadow-sm hover:shadow cursor-pointer"
           >
-            Un diagnostic personnalisé et certifié
+            Un diagnostic personnalisé offert
           </a>
+        </div>
         </div>
       </div>
 
-      {/* 4 Circular Category Buttons */}
+      {/* 4 Circular Category Buttons (temporairement commenté)
       <div className="flex items-center justify-center gap-4 sm:gap-8 md:gap-12 flex-wrap mb-8 sm:mb-10">
         {SERVICE_CATEGORIES.map((category) => {
           const isActive = category.id === activeCategory.id;
@@ -78,7 +91,6 @@ export default function ServicesSection() {
               aria-label={`Afficher les prestations pour ${category.name}`}
               aria-pressed={isActive}
             >
-              {/* Circular image with active gold ring */}
               <div
                 className={`relative w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full overflow-hidden transition-all duration-300 ${
                   isActive
@@ -95,7 +107,6 @@ export default function ServicesSection() {
                 />
               </div>
 
-              {/* Bold Category Label */}
               <span
                 className={`mt-2.5 sm:mt-3 text-xs sm:text-sm tracking-widest uppercase font-bold transition-colors duration-200 ${
                   isActive
@@ -109,9 +120,10 @@ export default function ServicesSection() {
           );
         })}
       </div>
+      */}
 
       {/* Pricing List Section */}
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-4xl mx-auto px-4">
         {/* Title above list matching selected category & Subtitle */}
         <div className="text-center mb-6 sm:mb-8">
           <h3 className="text-lg sm:text-2xl font-bold tracking-tight text-gray-900 dark:text-[#FDFBF7] uppercase font-sans">

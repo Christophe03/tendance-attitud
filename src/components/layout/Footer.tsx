@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowUp, MapPin, Phone, Sparkles } from 'lucide-react';
+import { ArrowUp, MapPin, Phone } from 'lucide-react';
 import { PARTNERS } from '../../data/partners';
 import { SALON_INFO } from '../../data/salonInfo';
 import LetterReveal from '../ui/LetterReveal';
@@ -27,6 +27,22 @@ function InstagramIcon({ className = 'w-4 h-4' }: { className?: string }) {
   );
 }
 
+function FacebookIcon({ className = 'w-4 h-4' }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+    </svg>
+  );
+}
+
+function TikTokIcon({ className = 'w-4 h-4' }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+    </svg>
+  );
+}
+
 export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -37,38 +53,60 @@ export default function Footer() {
   return (
     <footer className="bg-[#FAF8F5] dark:bg-[#1A2010] text-[#242B17] dark:text-[#F7F5EE] border-t border-[#EADFCB] dark:border-[#FFE88B]/20 relative transition-colors duration-300">
       {/* Partners Section */}
-      <div className="border-b border-[#EADFCB] dark:border-[#23301F] py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white dark:bg-[#182315] border border-[#EADFCB] dark:border-[#FFE88B]/30 text-[#8B6E1C] dark:text-[#FFE88B] text-xs font-semibold tracking-wider uppercase mb-3 shadow-sm">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Excellence &amp; Soins d'exception</span>
-          </div>
-
-          <h2 className="font-luxurious text-6xl sm:text-7xl md:text-8xl text-[#CBA338] dark:text-gold-400 font-normal tracking-wide drop-shadow-sm leading-tight sm:leading-snug py-2 mb-4">
+      <div className="border-b border-[#EADFCB] dark:border-[#23301F] py-12 sm:py-16 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-8 sm:mb-10">
+          <h2 className="font-luxurious text-5xl sm:text-6xl md:text-7xl text-[#8B6E1C] dark:text-[#FFE88B] font-normal tracking-wide leading-tight sm:leading-snug py-1">
             <LetterReveal text="Nos partenaires" stagger={0.045} />
           </h2>
-          <p className="text-sm sm:text-base text-[#5A6547] dark:text-[#F7F5EE]/70 max-w-2xl mx-auto mb-10">
-            Nous sélectionnons les plus grandes maisons professionnelles pour sublimer et protéger durablement vos cheveux.
-          </p>
+        </div>
 
-          {/* Partner Badges Grid */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4 sm:gap-6">
-            {PARTNERS.map((partner) => (
+        {/* Continuous Horizontal Logo Marquee */}
+        <div className="relative w-full overflow-hidden">
+          <div className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-24 z-10 bg-gradient-to-r from-[#FAF8F5] dark:from-[#1A2010] to-transparent" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-24 z-10 bg-gradient-to-l from-[#FAF8F5] dark:from-[#1A2010] to-transparent" />
+
+          <div className="animate-ticker items-center">
+            {[0, 1].map((trackIndex) => (
               <div
-                key={partner.id}
-                className="group p-4 rounded-2xl bg-white dark:bg-[#182315] border border-[#EADFCB] dark:border-[#23301F] hover:border-[#CBA338]/50 dark:hover:border-[#FFE88B]/50 transition-all duration-300 flex flex-col items-center justify-center text-center hover:scale-105 shadow-sm"
+                key={trackIndex}
+                aria-hidden={trackIndex === 1}
+                className="flex items-center shrink-0 gap-14 sm:gap-20 md:gap-28 pr-14 sm:pr-20 md:pr-28"
               >
-                <div className="w-14 h-14 rounded-full bg-[#EADFCB]/30 dark:bg-[#FDF8E8] text-[#242B17] dark:text-[#11180E] flex items-center justify-center font-serif font-bold text-lg mb-2 shadow-sm group-hover:bg-[#CBA338] group-hover:text-white dark:group-hover:bg-[#FFE88B] dark:group-hover:text-[#11180E] transition-colors">
-                  {partner.name.charAt(0)}
-                </div>
-                <h3 className="font-semibold text-sm text-[#242B17] dark:text-[#F7F5EE] group-hover:text-[#CBA338] dark:group-hover:text-[#FFE88B] transition-colors">
-                  {partner.name}
-                </h3>
-                {partner.description && (
-                  <p className="text-[11px] text-[#5A6547] dark:text-[#F7F5EE]/60 mt-1 line-clamp-2">
-                    {partner.description}
-                  </p>
-                )}
+                {PARTNERS.map((partner) => {
+                  const lightSrc = partner.logoLight ?? partner.logo;
+                  const darkSrc = partner.logoDark ?? partner.logo;
+                  const altText = trackIndex === 0 ? partner.name : '';
+
+                  return (
+                    <div
+                      key={`${trackIndex}-${partner.id}`}
+                      className="flex items-center justify-center shrink-0 h-14 sm:h-16 md:h-20 px-2 opacity-90 hover:opacity-100 transition-opacity duration-300"
+                    >
+                      {lightSrc && darkSrc ? (
+                        <>
+                          <Image
+                            src={lightSrc}
+                            alt={altText}
+                            width={180}
+                            height={72}
+                            className="h-9 sm:h-11 md:h-12 w-auto max-w-[160px] sm:max-w-[190px] object-contain dark:hidden"
+                          />
+                          <Image
+                            src={darkSrc}
+                            alt={altText}
+                            width={180}
+                            height={72}
+                            className="h-9 sm:h-11 md:h-12 w-auto max-w-[160px] sm:max-w-[190px] object-contain hidden dark:block"
+                          />
+                        </>
+                      ) : (
+                        <span className="font-serif font-semibold text-lg text-[#242B17] dark:text-[#F7F5EE]">
+                          {partner.name}
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
             ))}
           </div>
@@ -171,6 +209,32 @@ export default function Footer() {
                   {SALON_INFO.instagram.handle}
                 </a>
               </div>
+              {SALON_INFO.facebook && (
+                <div className="flex items-center gap-2.5">
+                  <FacebookIcon className="w-4 h-4 text-[#CBA338] dark:text-[#FFE88B] flex-shrink-0" />
+                  <a
+                    href={SALON_INFO.facebook.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#CBA338] dark:hover:text-[#FFE88B] transition-colors"
+                  >
+                    Facebook ({SALON_INFO.facebook.handle})
+                  </a>
+                </div>
+              )}
+              {SALON_INFO.tiktok && (
+                <div className="flex items-center gap-2.5">
+                  <TikTokIcon className="w-4 h-4 text-[#CBA338] dark:text-[#FFE88B] flex-shrink-0" />
+                  <a
+                    href={SALON_INFO.tiktok.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#CBA338] dark:hover:text-[#FFE88B] transition-colors"
+                  >
+                    TikTok ({SALON_INFO.tiktok.handle})
+                  </a>
+                </div>
+              )}
             </div>
           </div>
 

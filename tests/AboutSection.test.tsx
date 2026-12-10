@@ -9,7 +9,7 @@ describe('AboutSection Component', () => {
     expect(screen.getByText(/Le salon, notre équipe/i)).toBeInTheDocument();
     expect(screen.getAllByText(/Nathalie/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Stéphanie/i).length).toBeGreaterThan(0);
-    expect(screen.getByText(/40 ans d'expérience/i)).toBeInTheDocument();
+    expect(screen.getByText(/45 ans d'expérience/i)).toBeInTheDocument();
   });
 
   it('has section id "equipe" for anchor navigation', () => {
@@ -18,24 +18,24 @@ describe('AboutSection Component', () => {
     expect(section).toBeInTheDocument();
   });
 
-  it('renders team and interior images with valid alt text', () => {
+  it('renders team and interior background images with valid alt text', () => {
     render(<AboutSection />);
     const nathalieImg = screen.getByAltText(/Nathalie.*équipe.*tendance attitud/i);
     const stephanieImg = screen.getByAltText(/Stéphanie.*équipe.*tendance attitud/i);
-    const interiorImgs = screen.getAllByAltText(/intérieur.*salon.*allauch/i);
+    const interiorImg = screen.getByAltText(/intérieur.*salon.*allauch/i);
 
     expect(nathalieImg).toBeInTheDocument();
     expect(stephanieImg).toBeInTheDocument();
-    expect(interiorImgs.length).toBeGreaterThan(0);
+    expect(interiorImg).toBeInTheDocument();
 
-    expect(nathalieImg.getAttribute('src')).toMatch(/team/);
-    expect(stephanieImg.getAttribute('src')).toMatch(/stephanie/);
-    expect(interiorImgs[0].getAttribute('src')).toMatch(/interior(-v2)?\.webp/);
+    expect(nathalieImg.getAttribute('src')).toMatch(/1\.png/);
+    expect(stephanieImg.getAttribute('src')).toMatch(/2\.png/);
+    expect(interiorImg.getAttribute('src')).toMatch(/fond\.jpeg/);
   });
 
   it('highlights salon expertise and values', () => {
     render(<AboutSection />);
-    expect(screen.getAllByText(/Allauch/i).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/Tokio Inkarami/i).length).toBeGreaterThan(0);
+    expect(screen.getByText(/coloriste experte certifiée/i)).toBeInTheDocument();
+    expect(screen.getByText(/Spécialiste des balayages et des mèches/i)).toBeInTheDocument();
   });
 });
