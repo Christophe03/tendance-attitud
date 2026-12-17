@@ -54,8 +54,8 @@ export default function HeroSection() {
               className="group relative h-[320px] sm:h-[460px] md:h-[560px] lg:h-[640px] rounded-t-[56px] sm:rounded-t-[100px] md:rounded-t-[130px] lg:rounded-t-[150px] overflow-hidden border border-[#EADFCB]/80 dark:border-gold-400/40 shadow-2xl shadow-black/50 dark:shadow-black/80 bg-olive-900"
             >
               <Image
-                src="/photos/coupe texturisante.jpeg"
-                alt="Coiffure sur cheveux texturisés - Salon Tendance Attitud"
+                src="/images/photos/TA002.jpeg"
+                alt="Coiffure lissage et brillance - Salon Tendance Attitud"
                 fill
                 priority
                 sizes="(max-width: 640px) 33vw, (max-width: 1024px) 30vw, 360px"

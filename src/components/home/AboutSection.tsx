@@ -40,7 +40,7 @@ export default function AboutSection() {
 
             {/* Description Copy */}
             <p className="text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed font-normal drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]">
-              Depuis 20 ans, Tendance Attitude cultive une même passion : sublimer toutes les
+              Depuis 20 ans, Tendance Attitud&apos; cultive une même passion : sublimer toutes les
               textures de cheveux, des plus lisses aux plus bouclées et crépus. Notre équipe vous
               accueille dans un cadre familial et chaleureux, où chaque cliente bénéficie d&apos;une
               attention personnalisée. Ici, toutes les générations se retrouvent autour d&apos;une
@@ -71,8 +71,8 @@ export default function AboutSection() {
               </h3>
               <p className="text-xs sm:text-sm text-white/95 mt-2.5 leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.75)]">
                 Forte de plus de 30 ans d&apos;expérience, Nathalie est coloriste experte certifiée.
-                Forte de son expérience acquise durant dix années en tant que coiffeuse
-                ambassadrice Mizani et de son parcours de formatrice Redken Artist, elle met son
+                Grâce à son expérience acquise durant 10 ans en tant que coiffeuse ambassadrice,
+                formatrice et Artist pour des marques de renom comme Mizani et Redken, elle met son
                 savoir-faire au service de toutes les textures et de toutes les envies. Passionnée
                 par la diversité des cheveux, elle accorde une place essentielle à l&apos;écoute et
                 au conseil pour proposer à chaque cliente un accompagnement sur mesure, toujours

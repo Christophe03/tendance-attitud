@@ -40,7 +40,7 @@ const SPECIALTIES: Specialty[] = [
   {
     id: 'la-permanente',
     title: 'La permanente / Afro, permanente',
-    image: '/photos/IMG_4188.jpeg',
+    image: '/photos/coupe texturisante.jpeg',
     alt: 'La permanente et Afro permanente sur mesure',
   },
   {
@@ -52,7 +52,7 @@ const SPECIALTIES: Specialty[] = [
   {
     id: 'extensions',
     title: 'Extensions',
-    image: '/photos/extensions.jpeg',
+    image: '/images/photos/TA005.jpeg',
     alt: 'Extensions capillaires - Allongement et volume',
   },
   {
@@ -64,13 +64,13 @@ const SPECIALTIES: Specialty[] = [
   {
     id: 'homme',
     title: 'Homme',
-    image: '/photos/homme.jpeg',
+    image: '/images/photos/TA008.jpeg',
     alt: 'Coiffure et coupe pour Homme',
   },
   {
     id: 'enfants',
     title: 'Enfants',
-    image: '/photos/enfant.jpeg',
+    image: '/images/photos/TA006.jpeg',
     alt: 'Coiffure et coupe pour Enfants',
   },
 ];

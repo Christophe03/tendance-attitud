@@ -8,7 +8,7 @@ export interface FaqItem {
 export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'acces-bus',
-    question: 'Comment venir à Tendance Attitude ?',
+    question: "Comment venir à Tendance Attitud' ?",
     answer: 'Deux lignes de bus desservent le salon : le 63 et le 142.',
     category: 'acces',
   },

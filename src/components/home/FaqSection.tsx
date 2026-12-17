@@ -38,7 +38,7 @@ export default function FaqSection() {
   return (
     <section
       id="faq"
-      aria-label="Foire aux questions - Tendance Attitude Allauch"
+      aria-label="Foire aux questions - Tendance Attitud' Allauch"
       className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] dark:bg-[#242B17] transition-colors duration-300"
     >
       <div className="max-w-4xl mx-auto">
@@ -58,7 +58,7 @@ export default function FaqSection() {
             </div>
 
             <h2 className="font-times-cond font-bold text-3xl sm:text-4xl md:text-5xl text-[#242B17] dark:text-[#FDFBF7] tracking-wider uppercase mb-2">
-              Tendance Attitude
+              Tendance Attitud&apos;
             </h2>
 
             <p className="font-luxurious text-2xl sm:text-3xl md:text-4xl text-[#CBA338] dark:text-[#FFE88B]">
@@ -132,7 +132,7 @@ export default function FaqSection() {
           {/* Footer note matching the sheet */}
           <div className="mt-8 pt-8 border-t border-[#EADFCB]/60 dark:border-gold-500/20 text-center">
             <p className="text-xs sm:text-sm font-medium text-stone-500 dark:text-stone-400 tracking-wide mb-6">
-              Tendance Attitude • Votre salon, vos questions
+              Tendance Attitud&apos; • Votre salon, vos questions
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">

@@ -8,7 +8,7 @@ describe('FaqSection Component', () => {
   it('renders section heading, brand title and subtitle', () => {
     render(<FaqSection />);
     expect(screen.getByRole('region', { name: /Foire aux questions/i })).toBeInTheDocument();
-    expect(screen.getByText('Tendance Attitude')).toBeInTheDocument();
+    expect(screen.getByText("Tendance Attitud'")).toBeInTheDocument();
     expect(screen.getByText('Les réponses à vos questions')).toBeInTheDocument();
     expect(screen.getByText(/Votre salon, vos questions/i)).toBeInTheDocument();
   });
@@ -28,7 +28,7 @@ describe('FaqSection Component', () => {
     expect(screen.getByText(/coupes à sec uniquement sur les cheveux de types 3 et 4/i)).toBeInTheDocument();
 
     // Toggle the first question
-    const firstButton = screen.getByText('Comment venir à Tendance Attitude ?').closest('button');
+    const firstButton = screen.getByText("Comment venir à Tendance Attitud' ?").closest('button');
     expect(firstButton).toBeInTheDocument();
     if (firstButton) {
       await act(async () => {
