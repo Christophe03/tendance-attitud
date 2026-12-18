@@ -92,7 +92,7 @@ export default function Header() {
                   ? 'translate-y-0 shadow-[0_4px_16px_rgba(0,0,0,0.12)] ring-1 ring-[#EADFCB] dark:ring-gold-500/30'
                   : 'translate-y-2 sm:translate-y-3.5 md:translate-y-5 lg:translate-y-6 shadow-[0_8px_30px_rgba(0,0,0,0.15)] dark:shadow-[0_8px_30px_rgba(0,0,0,0.5)] ring-2 ring-[#EADFCB]/80 dark:ring-gold-500/40'
               }`}
-              aria-label="Retour à l'accueil Salon Tendance Attitud"
+              aria-label="Retour à l'accueil Salon Tendance Attitud'"
             >
               <div
                 className={`rounded-full overflow-hidden p-1 sm:p-1.5 md:p-2 bg-white flex items-center justify-center transition-all duration-300 ease-out ${
@@ -103,7 +103,7 @@ export default function Header() {
               >
                 <Image
                   src="/images/logo.png"
-                  alt="Logo Salon Tendance Attitud Allauch"
+                  alt="Logo Salon Tendance Attitud' Allauch"
                   width={145}
                   height={145}
                   sizes="(max-width: 640px) 44px, (max-width: 768px) 61px, (max-width: 1024px) 85px, (max-width: 1280px) 105px, 118px"

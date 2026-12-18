@@ -1,7 +1,7 @@
 import { SalonInfo, DaySchedule } from '../types/salon';
 
 export const SALON_INFO: SalonInfo = {
-  name: 'Salon Tendance Attitud',
+  name: "Salon Tendance Attitud'",
   tagline: "Tous les cheveux méritent d'être sublimés",
   address: {
     street: '44 avenue Salvador Allende',

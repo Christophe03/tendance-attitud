@@ -8,7 +8,7 @@ import { SALON_INFO } from '../../data/salonInfo';
 import ServiceItem from './ServiceItem';
 
 const CATEGORY_TITLES: Record<string, string> = {
-  boucles: 'FEMMES BOUCLÉS / ONDULÉS / BOUCLÉS',
+  boucles: 'FEMMES BOUCLES : ONDULÉS / BOUCLÉS',
   lissage: 'LISSAGE BRÉSILIEN & AU TANIN',
   crepus: 'CHEVEUX CRÉPUS & TEXTURÉS',
   ondulations: 'ONDULATIONS & EFFET WAVY',
@@ -124,22 +124,19 @@ export default function ServicesSection() {
 
       {/* Pricing List Section */}
       <div className="max-w-4xl mx-auto px-4">
-        {/* Title above list matching selected category & Subtitle */}
-        <div className="text-center mb-6 sm:mb-8">
-          <h3 className="text-lg sm:text-2xl font-bold tracking-tight text-gray-900 dark:text-[#FDFBF7] uppercase font-sans">
+        {/* Left-aligned category heading & centered descriptive subtitle */}
+        <div className="mb-6">
+          <h3 className="text-left text-base sm:text-lg font-extrabold tracking-tight text-[#4A3F0E] dark:text-[#FFE88B] uppercase font-sans mb-3">
             {displayTitle}
           </h3>
-          <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1.5 italic">
-            Le tarif de chaque prestation sera fixé seulement après diagnostic personnalisé.
-          </p>
           {activeCategory.description && (
-            <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-300 mt-2 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-center text-sm sm:text-base text-[#4A3F0E] dark:text-gray-300 max-w-2xl mx-auto leading-relaxed">
               {activeCategory.description}
             </p>
           )}
         </div>
 
-        {/* Service rows / cards with Framer Motion Transition */}
+        {/* Unified white card containing all service rows separated by subtle dividers */}
         <AnimatePresence mode="wait">
           <motion.div
             key={activeCategory.id}
@@ -147,7 +144,7 @@ export default function ServicesSection() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25, ease: 'easeInOut' }}
-            className="space-y-3 sm:space-y-4"
+            className="bg-white dark:bg-[#1E2513] rounded-2xl border border-gray-200/80 dark:border-gold-500/20 shadow-[0_4px_24px_rgba(0,0,0,0.05)] divide-y divide-gray-100 dark:divide-gold-500/15 overflow-hidden"
           >
             {activeCategory.services.map((service) => (
               <ServiceItem key={service.id} service={service} />

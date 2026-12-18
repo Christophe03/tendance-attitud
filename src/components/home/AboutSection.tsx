@@ -16,7 +16,7 @@ export default function AboutSection() {
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
           src="/photos/Photos de profil/fond.jpeg"
-          alt="Intérieur chaleureux et moderne du salon de coiffure Tendance Attitud à Allauch"
+          alt="Intérieur chaleureux et moderne du salon de coiffure Tendance Attitud' à Allauch"
           fill
           sizes="100vw"
           className="object-cover object-center"
@@ -60,7 +60,7 @@ export default function AboutSection() {
               <div className="w-44 sm:w-56 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
                 <Image
                   src="/photos/Photos de profil/Image-prodil-site-tendanceattitud/1.png"
-                  alt="Nathalie, coloriste experte de l'équipe Tendance Attitud"
+                  alt="Nathalie, coloriste experte de l'équipe Tendance Attitud'"
                   fill
                   sizes="(max-width: 640px) 224px, 256px"
                   className="object-contain object-bottom drop-shadow-[0_8px_20px_rgba(0,0,0,0.45)]"
@@ -85,7 +85,7 @@ export default function AboutSection() {
               <div className="w-44 sm:w-56 md:w-64 aspect-[4/5] relative mb-2 transition-transform duration-300 group-hover:scale-[1.03]">
                 <Image
                   src="/photos/Photos de profil/Image-prodil-site-tendanceattitud/2.png"
-                  alt="Stéphanie, coiffeuse experte de l'équipe Tendance Attitud"
+                  alt="Stéphanie, coiffeuse experte de l'équipe Tendance Attitud'"
                   fill
                   sizes="(max-width: 640px) 224px, 256px"
                   className="object-contain object-bottom drop-shadow-[0_8px_20px_rgba(0,0,0,0.45)]"

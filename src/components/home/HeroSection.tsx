@@ -19,7 +19,7 @@ const HAIR_TYPES = [
 export default function HeroSection() {
   return (
     <section
-      aria-label="Salon de coiffure Tendance Attitud à Allauch - Tous les types de cheveux"
+      aria-label="Salon de coiffure Tendance Attitud' à Allauch - Tous les types de cheveux"
       className="relative w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 pb-10 sm:pt-6 sm:pb-14"
     >
       <div className="relative mx-auto max-w-5xl">
@@ -36,7 +36,7 @@ export default function HeroSection() {
             >
               <Image
                 src="/photos/acceuil 1.jpeg"
-                alt="Coiffure lissage et ondulations blondes - Salon Tendance Attitud"
+                alt="Coiffure lissage et ondulations blondes - Salon Tendance Attitud'"
                 fill
                 priority
                 sizes="(max-width: 640px) 33vw, (max-width: 1024px) 30vw, 360px"
@@ -55,7 +55,7 @@ export default function HeroSection() {
             >
               <Image
                 src="/images/photos/TA002.jpeg"
-                alt="Coiffure lissage et brillance - Salon Tendance Attitud"
+                alt="Coiffure lissage et brillance - Salon Tendance Attitud'"
                 fill
                 priority
                 sizes="(max-width: 640px) 33vw, (max-width: 1024px) 30vw, 360px"
@@ -74,7 +74,7 @@ export default function HeroSection() {
             >
               <Image
                 src="/photos/acceuil boucle 2.jpeg"
-                alt="Coiffure boucles volumineuses et naturelles - Salon Tendance Attitud"
+                alt="Coiffure boucles volumineuses et naturelles - Salon Tendance Attitud'"
                 fill
                 priority
                 sizes="(max-width: 640px) 33vw, (max-width: 1024px) 30vw, 360px"

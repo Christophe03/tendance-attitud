@@ -8,7 +8,7 @@ import Button from '../../components/ui/Button';
 export const metadata: Metadata = {
   title: 'Mentions Légales & Confidentialité',
   description:
-    'Mentions légales, politique de confidentialité, RGPD et informations réglementaires du Salon de coiffure Tendance Attitud à Allauch (13190).',
+    "Mentions légales, politique de confidentialité, RGPD et informations réglementaires du Salon de coiffure Tendance Attitud' à Allauch (13190).",
   robots: {
     index: true,
     follow: true,
@@ -34,13 +34,13 @@ export default function MentionsLegalesPage() {
           <div className="flex items-center gap-3">
             <Image
               src="/images/logo.png"
-              alt="Logo Tendance Attitud"
+              alt="Logo Tendance Attitud'"
               width={40}
               height={40}
               className="w-10 h-10 rounded-full border border-[#E5C368]/60 object-cover"
             />
             <span className="font-serif font-bold text-[#E5C368] hidden sm:inline">
-              Tendance Attitud
+              Tendance Attitud'
             </span>
           </div>
         </div>
@@ -70,7 +70,7 @@ export default function MentionsLegalesPage() {
             </h2>
             <div className="space-y-2 text-sm text-[#F7F5EE]/85 leading-relaxed">
               <p>
-                <strong>Dénomination commerciale :</strong> Salon Tendance Attitud
+                <strong>Dénomination commerciale :</strong> Salon Tendance Attitud'
               </p>
               <p>
                 <strong>Activité :</strong> Salon de coiffure mixte, soins capillaires d'exception et barbier
@@ -123,7 +123,7 @@ export default function MentionsLegalesPage() {
             </h2>
             <div className="space-y-3 text-sm text-[#F7F5EE]/85 leading-relaxed">
               <p>
-                Le Salon Tendance Attitud est propriétaire exclusif des droits de propriété intellectuelle ou détient les droits d'usage sur tous les éléments accessibles sur le site, notamment les textes, images de réalisations, graphismes, logo, icônes, et éléments d'identité visuelle.
+                Le Salon Tendance Attitud' est propriétaire exclusif des droits de propriété intellectuelle ou détient les droits d'usage sur tous les éléments accessibles sur le site, notamment les textes, images de réalisations, graphismes, logo, icônes, et éléments d'identité visuelle.
               </p>
               <p>
                 Les marques partenaires citées (Tokio Inkarami, L'Oréal Professionnel, Kérastase, Olaplex, Ybera Paris, Redken) sont la propriété exclusive de leurs dépositaires respectifs.
@@ -159,10 +159,10 @@ export default function MentionsLegalesPage() {
             </h2>
             <div className="space-y-3 text-sm text-[#F7F5EE]/85 leading-relaxed">
               <p>
-                Le site Salon Tendance Attitud est conçu pour minimiser les traceurs. Aucun cookie publicitaire ou de profilage n'est déposé sans votre consentement. Seuls des cookies strictement techniques nécessaires à la navigation et à la fluidité du service peuvent être utilisés.
+                Le site Salon Tendance Attitud' est conçu pour minimiser les traceurs. Aucun cookie publicitaire ou de profilage n'est déposé sans votre consentement. Seuls des cookies strictement techniques nécessaires à la navigation et à la fluidité du service peuvent être utilisés.
               </p>
               <p>
-                Le site contient des liens hypertextes vers d'autres sites (notamment Planity et Instagram). Le Salon Tendance Attitud n'a pas la possibilité de vérifier en permanence l'intégralité du contenu des sites ainsi visités, et décline toute responsabilité quant aux éventuels risques de contenus illicites.
+                Le site contient des liens hypertextes vers d"autres sites (notamment Planity et Instagram). Le Salon Tendance Attitud' n"a pas la possibilité de vérifier en permanence l'intégralité du contenu des sites ainsi visités, et décline toute responsabilité quant aux éventuels risques de contenus illicites.
               </p>
             </div>
           </section>

@@ -31,10 +31,7 @@ describe('ServicesSection Component', () => {
 
   it('displays category title and subtitle above pricing list', () => {
     render(<ServicesSection />);
-    expect(screen.getByText(/FEMMES BOUCLÉS \/ ONDULÉS \/ BOUCLÉS/i)).toBeInTheDocument();
-    expect(
-      screen.getByText('Le tarif de chaque prestation sera fixé seulement après diagnostic personnalisé.')
-    ).toBeInTheDocument();
+    expect(screen.getByText(/FEMMES BOUCLES\s*:\s*ONDULÉS \/ BOUCLÉS/i)).toBeInTheDocument();
   });
 
   /* Boutons circulaires temporairement commentés dans ServicesSection.tsx

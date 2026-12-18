@@ -135,8 +135,8 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Tendance Attitud | Salon de Coiffure à Allauch (13190) — Boucles & Lissage',
-    template: '%s | Tendance Attitud Allauch',
+    default: "Tendance Attitud' | Salon de Coiffure à Allauch (13190) — Boucles & Lissage",
+    template: "%s | Tendance Attitud' Allauch",
   },
   description:
     'Salon de coiffure expert à Allauch (13190). Sublimation de toutes textures : boucles naturelles curly, lissage brésilien & tanin, cheveux crépus, soin Tokio Inkarami et balayage. Prenez rendez-vous en ligne sur Planity.',
@@ -153,13 +153,13 @@ export const metadata: Metadata = {
     'cheveux crépus Allauch',
     'coiffure cheveux texturés',
     'balayage Allauch',
-    'Planity Tendance Attitud Allauch',
+    "Planity Tendance Attitud' Allauch",
     'Nathalie coiffure Allauch',
     'coiffeur mixte Allauch village',
   ],
-  authors: [{ name: 'Nathalie - Salon Tendance Attitud', url: 'https://www.tendanceattitud.fr' }],
-  creator: 'Salon Tendance Attitud',
-  publisher: 'Salon Tendance Attitud',
+  authors: [{ name: "Nathalie - Salon Tendance Attitud'", url: 'https://www.tendanceattitud.fr' }],
+  creator: "Salon Tendance Attitud'",
+  publisher: "Salon Tendance Attitud'",
   category: 'beauty salon',
   classification: "Salon de coiffure, Soins capillaires d'exception",
   formatDetection: {
@@ -185,11 +185,11 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Tendance Attitud | Salon de Coiffure à Allauch (13190) — Boucles & Lissage',
+    title: "Tendance Attitud' | Salon de Coiffure à Allauch (13190) — Boucles & Lissage",
     description:
       'Salon de coiffure expert à Allauch pour sublimer tous les cheveux : boucles naturelles, lissage brésilien, cheveux crépus, ondulations et soin Tokio Inkarami. Prenez rendez-vous en ligne sur Planity.',
     url: 'https://www.tendanceattitud.fr',
-    siteName: 'Salon Tendance Attitud',
+    siteName: "Salon Tendance Attitud'",
     locale: 'fr_FR',
     type: 'website',
     images: [
@@ -197,13 +197,13 @@ export const metadata: Metadata = {
         url: '/images/hero/hero-center-v2.webp',
         width: 1200,
         height: 630,
-        alt: 'Salon Tendance Attitud Allauch - Coiffure Boucles et Lissage',
+        alt: "Salon Tendance Attitud' Allauch - Coiffure Boucles et Lissage",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tendance Attitud | Salon de Coiffure à Allauch (13190)',
+    title: "Tendance Attitud' | Salon de Coiffure à Allauch (13190)",
     description:
       'Salon de coiffure expert à Allauch : boucles naturelles, lissage brésilien, cheveux crépus et soin Tokio Inkarami.',
     images: ['https://www.tendanceattitud.fr/images/hero/hero-center-v2.webp'],
@@ -226,8 +226,8 @@ const jsonLd = {
     {
       '@type': ['HairSalon', 'BeautySalon', 'HealthAndBeautyBusiness', 'LocalBusiness'],
       '@id': 'https://www.tendanceattitud.fr/#salon',
-      name: 'Salon Tendance Attitud',
-      legalName: 'Salon Tendance Attitud',
+      name: "Salon Tendance Attitud'",
+      legalName: "Salon Tendance Attitud'",
       description:
         "Salon de coiffure expert à Allauch pour toutes les textures capillaires : spécialiste des boucles naturelles, du lissage brésilien & au tanin, des cheveux crépus et du soin réparateur Tokio Inkarami.",
       image: [
@@ -334,7 +334,7 @@ const jsonLd = {
       ],
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Prestations Coiffure Tendance Attitud',
+        name: "Prestations Coiffure Tendance Attitud'",
         itemListElement: [
           {
             '@type': 'OfferCatalog',

@@ -85,7 +85,7 @@ export default function ContactMapSection() {
 
             {/* Main Editorial Heading */}
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#242B17] dark:text-gold-400 font-bold leading-tight tracking-tight mb-4">
-              <LetterReveal text="Salon Tendance Attitud" stagger={0.04} />
+              <LetterReveal text="Salon Tendance Attitud'" stagger={0.04} />
             </h2>
 
             <p className="text-sm sm:text-base text-[#5A6547] dark:text-[#F7F5EE]/80 leading-relaxed font-light mb-6">
@@ -223,9 +223,9 @@ export default function ContactMapSection() {
           className="lg:col-span-6 flex flex-col justify-center"
         >
           <div className="relative w-full aspect-[4/3] sm:aspect-[16/11] lg:h-full min-h-[340px] sm:min-h-[420px] lg:min-h-[520px] rounded-3xl overflow-hidden border border-[#EADFCB] dark:border-[#FFE88B]/30 shadow-xl dark:shadow-2xl bg-white dark:bg-[#1E2513] group">
-            {/* Interactive Google Map embed with Allauch Village Tendance Attitud */}
+            {/* Interactive Google Map embed with Allauch Village Tendance Attitud' */}
             <iframe
-              title="Carte de localisation - Allauch Village Tendance Attitud, 44 avenue Salvador Allende"
+              title="Carte de localisation - Allauch Village Tendance Attitud', 44 avenue Salvador Allende"
               src="https://maps.google.com/maps?q=Tendance+Attitud%2C+44+Avenue+Salvador+Allende%2C+13190+Allauch&t=&z=16&ie=UTF8&iwloc=&output=embed"
               className="w-full h-full min-h-[340px] sm:min-h-[420px] lg:min-h-[520px] border-0"
               loading="lazy"
@@ -236,14 +236,14 @@ export default function ContactMapSection() {
             {/* Top Inset Badge: Location pin */}
             <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 dark:bg-[#11180E]/95 border border-[#EADFCB] dark:border-gold-400/50 text-[#242B17] dark:text-gold-300 text-xs font-semibold shadow-lg backdrop-blur-md pointer-events-auto">
               <MapPin className="w-3.5 h-3.5 text-[#CBA338] dark:text-gold-400" />
-              <span>Allauch Village — Tendance Attitud</span>
+              <span>Allauch Village — Tendance Attitud'</span>
             </div>
 
             {/* Bottom Inset Overlay Card with GPS Button */}
             <div className="absolute bottom-4 inset-x-4 sm:bottom-6 sm:inset-x-6 z-10 p-4 sm:p-5 rounded-2xl bg-white/95 dark:bg-[#11180E]/95 border border-[#EADFCB] dark:border-[#FFE88B]/40 shadow-2xl backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between gap-4 pointer-events-auto">
               <div className="min-w-0">
                 <span className="font-serif font-bold text-sm sm:text-base text-[#242B17] dark:text-gold-300 block truncate">
-                  Tendance Attitud
+                  Tendance Attitud'
                 </span>
                 <span className="text-xs text-[#5A6547] dark:text-[#F7F5EE]/80 block truncate">
                   44 avenue Salvador Allende, 13190 Allauch
@@ -254,7 +254,7 @@ export default function ContactMapSection() {
                 href="https://www.google.com/maps/dir/?api=1&destination=Tendance+Attitud,+44+Avenue+Salvador+Allende,+13190+Allauch"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Lancer l'itinéraire GPS vers Tendance Attitud Allauch"
+                aria-label="Lancer l'itinéraire GPS vers Tendance Attitud' Allauch"
                 className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-black font-semibold text-xs tracking-wider uppercase shadow-md transition-all active:scale-95 flex-shrink-0"
               >
                 <Navigation className="w-3.5 h-3.5" />
@@ -272,7 +272,7 @@ export default function ContactMapSection() {
             href={SALON_INFO.facebook.url}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Rejoindre Tendance Attitud sur Facebook"
+            aria-label="Rejoindre Tendance Attitud' sur Facebook"
             className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-medium text-[#242B17] dark:text-[#F7F5EE] hover:text-[#CBA338] dark:hover:text-[#FFE88B] transition-colors whitespace-nowrap"
           >
             <FacebookIcon className="w-6 h-6 text-[#1877F2] transition-transform duration-300 group-hover:scale-110" />
@@ -284,7 +284,7 @@ export default function ContactMapSection() {
           href={SALON_INFO.instagram.url}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Rejoindre Tendance Attitud sur Instagram"
+          aria-label="Rejoindre Tendance Attitud' sur Instagram"
           className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-medium text-[#242B17] dark:text-[#F7F5EE] hover:text-[#CBA338] dark:hover:text-[#FFE88B] transition-colors whitespace-nowrap"
         >
           <InstagramIcon className="w-6 h-6 text-[#E4405F] transition-transform duration-300 group-hover:scale-110" />
@@ -296,7 +296,7 @@ export default function ContactMapSection() {
             href={SALON_INFO.tiktok.url}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Rejoindre Tendance Attitud sur TikTok"
+            aria-label="Rejoindre Tendance Attitud' sur TikTok"
             className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-medium text-[#242B17] dark:text-[#F7F5EE] hover:text-[#CBA338] dark:hover:text-[#FFE88B] transition-colors whitespace-nowrap"
           >
             <TikTokIcon className="w-6 h-6 text-[#242B17] dark:text-white transition-transform duration-300 group-hover:scale-110" />

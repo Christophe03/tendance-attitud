@@ -2,8 +2,8 @@
 
 import React from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { SALON_INFO } from '../../data/salonInfo';
 
 interface Specialty {
   id: string;
@@ -17,7 +17,7 @@ const SPECIALTIES: Specialty[] = [
     id: 'soins-sur-mesure',
     title: 'Soins sur-mesure',
     image: '/photos/soin sur mesure.jpeg',
-    alt: 'Soins sur-mesure capillaires - Salon Tendance Attitud',
+    alt: "Soins sur-mesure capillaires - Salon Tendance Attitud'",
   },
   {
     id: 'coupe-signature-texturisante',
@@ -92,10 +92,12 @@ export default function ServicesGrid() {
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: index * 0.04 }}
           >
-            <Link
-              href="#prestations"
+            <a
+              href={SALON_INFO.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex flex-col focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded-2xl"
-              aria-label={`Découvrir la spécialité ${item.title}`}
+              aria-label={`Réserver ${item.title} sur Planity`}
             >
               <div className="rounded-2xl overflow-hidden aspect-[4/3] relative shadow-md group bg-[#EADFCB]/20 dark:bg-olive-900 border border-[#EADFCB]/60 dark:border-gold-500/20">
                 <Image
@@ -110,7 +112,7 @@ export default function ServicesGrid() {
               <p className="font-semibold text-sm sm:text-base text-[#242B17] dark:text-[#FDFBF7] mt-2 text-center transition-colors group-hover:text-gold-600 dark:group-hover:text-gold-400">
                 {item.title}
               </p>
-            </Link>
+            </a>
           </motion.div>
         ))}
       </div>

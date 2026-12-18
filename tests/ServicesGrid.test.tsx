@@ -28,12 +28,17 @@ describe('ServicesGrid Component', () => {
     ).toBeInTheDocument();
   });
 
-  it('renders links to #prestations for all 10 specialty cards', () => {
+  it('renders Planity booking links for all 10 specialty cards', () => {
     render(<ServicesGrid />);
     const links = screen.getAllByRole('link');
     expect(links.length).toBe(10);
     links.forEach((link) => {
-      expect(link).toHaveAttribute('href', '#prestations');
+      expect(link).toHaveAttribute(
+        'href',
+        'https://www.planity.com/tendance-attitud-13190-allauch'
+      );
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     });
   }, 15000);
 

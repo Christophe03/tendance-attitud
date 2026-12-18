@@ -122,7 +122,7 @@ export default function InstagramSection() {
             href={facebookUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Rejoignez Tendance Attitud sur Facebook"
+            aria-label="Rejoignez Tendance Attitud' sur Facebook"
             className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-[#EADFCB] dark:border-gold-400/30 bg-white/90 dark:bg-olive-900/90 text-olive-900 dark:text-gold-200 hover:text-[#CBA338] dark:hover:text-[#FFE88B] hover:border-[#CBA338] dark:hover:border-gold-400 shadow-sm hover:shadow-md transition-all duration-300 font-medium text-sm sm:text-base group"
           >
             <FacebookIcon className="w-5 h-5 text-[#1877F2] transition-transform duration-300 group-hover:scale-110" />
@@ -133,7 +133,7 @@ export default function InstagramSection() {
             href={instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Rejoignez Tendance Attitud sur Instagram"
+            aria-label="Rejoignez Tendance Attitud' sur Instagram"
             className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-[#EADFCB] dark:border-gold-400/30 bg-white/90 dark:bg-olive-900/90 text-olive-900 dark:text-gold-200 hover:text-[#CBA338] dark:hover:text-[#FFE88B] hover:border-[#CBA338] dark:hover:border-gold-400 shadow-sm hover:shadow-md transition-all duration-300 font-medium text-sm sm:text-base group"
           >
             <InstagramIcon className="w-5 h-5 text-[#E4405F] transition-transform duration-300 group-hover:scale-110" />
@@ -144,7 +144,7 @@ export default function InstagramSection() {
             href={tiktokUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Rejoignez Tendance Attitud sur TikTok"
+            aria-label="Rejoignez Tendance Attitud' sur TikTok"
             className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-[#EADFCB] dark:border-gold-400/30 bg-white/90 dark:bg-olive-900/90 text-olive-900 dark:text-gold-200 hover:text-[#CBA338] dark:hover:text-[#FFE88B] hover:border-[#CBA338] dark:hover:border-gold-400 shadow-sm hover:shadow-md transition-all duration-300 font-medium text-sm sm:text-base group"
           >
             <TikTokIcon className="w-5 h-5 text-[#242B17] dark:text-white transition-transform duration-300 group-hover:scale-110" />
@@ -178,7 +178,7 @@ export default function InstagramSection() {
             <div className="relative w-full h-full overflow-hidden">
               <Image
                 src="/photos/IMG_0601.jpeg"
-                alt="Balayage blond lumineux et boucles - Salon Tendance Attitud Allauch"
+                alt="Balayage blond lumineux et boucles - Salon Tendance Attitud' Allauch"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 380px"
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
@@ -217,7 +217,7 @@ export default function InstagramSection() {
               onPlay={() => setIsPlaying(true)}
               onPause={() => setIsPlaying(false)}
               className="w-full h-full object-cover"
-              aria-label="Vidéo Reel Avant / Après Balayage au salon Tendance Attitud"
+              aria-label="Vidéo Reel Avant / Après Balayage au salon Tendance Attitud'"
             />
 
             {/* Top Badges */}
@@ -316,7 +316,7 @@ export default function InstagramSection() {
             <div className="relative w-full h-full overflow-hidden">
               <Image
                 src="/photos/acceuil2.jpeg"
-                alt="Accueil chaleureux et expertise coiffure au salon Tendance Attitud Allauch"
+                alt="Accueil chaleureux et expertise coiffure au salon Tendance Attitud' Allauch"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 380px"
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"

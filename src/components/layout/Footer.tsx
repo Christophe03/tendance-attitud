@@ -121,14 +121,14 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <Image
                 src="/images/logo.png"
-                alt="Logo Salon Tendance Attitud"
+                alt="Logo Salon Tendance Attitud'"
                 width={48}
                 height={48}
                 className="w-12 h-12 rounded-full border border-[#CBA338]/60 dark:border-[#FFE88B]/60 object-cover"
               />
               <div>
                 <span className="font-serif font-bold text-lg text-[#242B17] dark:text-[#FFE88B] block">
-                  Tendance Attitud
+                  Tendance Attitud'
                 </span>
                 <span className="text-xs text-[#5A6547] dark:text-[#F7F5EE]/70 tracking-widest uppercase">
                   Coiffure mixte &amp; Barbier
@@ -265,7 +265,7 @@ export default function Footer() {
 
         {/* Bottom Bar: Copyright & Legal */}
         <div className="pt-8 border-t border-[#EADFCB] dark:border-[#23301F] flex flex-col sm:flex-row items-center justify-between text-xs text-[#5A6547] dark:text-[#F7F5EE]/60 gap-4">
-          <p>© {currentYear} Salon Tendance Attitud — Tous droits réservés.</p>
+          <p>© {currentYear} Salon Tendance Attitud' — Tous droits réservés.</p>
           <div className="flex items-center gap-6">
             <Link
               href="/mentions-legales"
