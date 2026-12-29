@@ -156,6 +156,20 @@ export const metadata: Metadata = {
     "Planity Tendance Attitud' Allauch",
     'Nathalie coiffure Allauch',
     'coiffeur mixte Allauch village',
+    'coiffeur Plan-de-Cuques',
+    'coiffeur Marseille 13e',
+    'coiffeur Marseille 12e',
+    'coiffeur Aubagne',
+    'salon de coiffure Bouches-du-Rhône',
+    'coiffeur Provence-Alpes-Côte d\'Azur',
+    'coupe à sec cheveux bouclés Marseille',
+    'coiffeur cheveux crépus Bouches-du-Rhône',
+    'coiffeur afro Allauch Marseille',
+    'balayage blond Allauch',
+    'extensions cheveux Allauch',
+    'tresses Allauch',
+    'coiffure mariage Allauch',
+    'diagnostic capillaire gratuit Allauch',
   ],
   authors: [{ name: "Nathalie - Salon Tendance Attitud'", url: 'https://www.tendanceattitud.fr' }],
   creator: "Salon Tendance Attitud'",
@@ -191,6 +205,7 @@ export const metadata: Metadata = {
     url: 'https://www.tendanceattitud.fr',
     siteName: "Salon Tendance Attitud'",
     locale: 'fr_FR',
+    countryName: 'France',
     type: 'website',
     images: [
       {
@@ -214,9 +229,15 @@ export const metadata: Metadata = {
   },
   other: {
     'geo.region': 'FR-13',
-    'geo.placename': 'Allauch',
+    'geo.country': 'FR',
+    'geo.placename': 'Allauch, Bouches-du-Rhône, France',
     'geo.position': '43.356591;5.485938',
     ICBM: '43.356591, 5.485938',
+    'content-language': 'fr-FR',
+    'og:locality': 'Allauch',
+    'og:region': "Provence-Alpes-Côte d'Azur",
+    'og:postal-code': '13190',
+    'og:country-name': 'France',
   },
 };
 
@@ -224,10 +245,22 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'WebSite',
+      '@id': 'https://www.tendanceattitud.fr/#website',
+      url: 'https://www.tendanceattitud.fr',
+      name: "Salon Tendance Attitud' — Coiffeur à Allauch (13190)",
+      inLanguage: 'fr-FR',
+      publisher: { '@id': 'https://www.tendanceattitud.fr/#salon' },
+    },
+    {
       '@type': ['HairSalon', 'BeautySalon', 'HealthAndBeautyBusiness', 'LocalBusiness'],
       '@id': 'https://www.tendanceattitud.fr/#salon',
       name: "Salon Tendance Attitud'",
       legalName: "Salon Tendance Attitud'",
+      alternateName: ['Tendance Attitud', 'Tendance Attitud Allauch', 'Salon Tendance Attitude Allauch'],
+      inLanguage: 'fr-FR',
+      availableLanguage: ['French'],
+      hasMap: 'https://maps.google.com/?q=Tendance+Attitud,+44+Avenue+Salvador+Allende,+13190+Allauch',
       description:
         "Salon de coiffure expert à Allauch pour toutes les textures capillaires : spécialiste des boucles naturelles, du lissage brésilien & au tanin, des cheveux crépus et du soin réparateur Tokio Inkarami.",
       image: [
@@ -264,6 +297,9 @@ const jsonLd = {
         { '@type': 'Place', name: 'Château-Gombert' },
         { '@type': 'Place', name: 'Les Trois-Lucs' },
         { '@type': 'Place', name: 'La Valentine' },
+        { '@type': 'AdministrativeArea', name: 'Bouches-du-Rhône' },
+        { '@type': 'AdministrativeArea', name: "Provence-Alpes-Côte d'Azur" },
+        { '@type': 'Country', name: 'France' },
       ],
       founder: {
         '@type': 'Person',
