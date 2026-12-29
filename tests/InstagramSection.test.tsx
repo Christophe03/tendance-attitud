@@ -50,7 +50,7 @@ describe('InstagramSection Component', () => {
     const video = screen.getByLabelText(/vidéo reel avant \/ après balayage/i) as HTMLVideoElement;
     expect(video).toBeInTheDocument();
     expect(video.tagName.toLowerCase()).toBe('video');
-    expect(video.getAttribute('src')).toBe('/photos/IMG_7311.MOV');
+    expect(video.getAttribute('src')).toBe('/photos/Avant après balayage.mp4');
     expect(video).toHaveAttribute('playsinline');
     expect(video).toHaveAttribute('loop');
     expect(video.muted).toBe(true);
@@ -59,7 +59,7 @@ describe('InstagramSection Component', () => {
     expect(screen.getByText(/Avant \/ Après Balayage/i)).toBeInTheDocument();
   });
 
-  it('supports interactive play/pause and mute/unmute video controls', async () => {
+  it('supports interactive play/pause and keeps video permanently muted', async () => {
     render(<InstagramSection />);
 
     const video = screen.getByLabelText(/vidéo reel avant \/ après balayage/i) as HTMLVideoElement;
@@ -73,26 +73,14 @@ describe('InstagramSection Component', () => {
       fireEvent.click(playOverlayButton);
     });
     expect(window.HTMLMediaElement.prototype.play).toHaveBeenCalled();
+    expect(video.muted).toBe(true);
 
     // Bottom play/pause button
     const playPauseBottom = screen.getByRole('button', { name: /lire la vidéo|mettre en pause/i });
     expect(playPauseBottom).toBeInTheDocument();
 
-    // Mute/unmute button
-    const muteButton = screen.getByRole('button', { name: /activer le son/i });
-    expect(muteButton).toBeInTheDocument();
-    await act(async () => {
-      fireEvent.click(muteButton);
-    });
-    expect(video.muted).toBe(false);
-
-    // Click again to mute
-    const unmuteButton = screen.getByRole('button', { name: /couper le son/i });
-    expect(unmuteButton).toBeInTheDocument();
-    await act(async () => {
-      fireEvent.click(unmuteButton);
-    });
-    expect(video.muted).toBe(true);
+    // Audio toggle button should not be present (sound disabled)
+    expect(screen.queryByRole('button', { name: /activer le son|couper le son/i })).not.toBeInTheDocument();
   });
 
   it('has accessible section markup with aria-label', () => {

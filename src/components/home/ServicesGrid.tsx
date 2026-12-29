@@ -16,13 +16,13 @@ const SPECIALTIES: Specialty[] = [
   {
     id: 'soins-sur-mesure',
     title: 'Soins sur-mesure',
-    image: '/photos/soin sur mesure.jpeg',
+    image: '/photos/soin sur mesure 01.jpeg',
     alt: "Soins sur-mesure capillaires - Salon Tendance Attitud'",
   },
   {
     id: 'coupe-signature-texturisante',
     title: 'Coupe signature / Coupe texturisante',
-    image: '/photos/coupe texturisante.jpeg',
+    image: '/photos/coupe signature.jpeg',
     alt: 'Coupe signature et coupe texturisante sur cheveux naturels',
   },
   {

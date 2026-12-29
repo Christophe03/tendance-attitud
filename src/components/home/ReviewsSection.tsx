@@ -101,8 +101,8 @@ export default function ReviewsSection() {
         />
 
         <BeforeAfterSlider
-          beforeSrc="/photos/Avant_après/avant7-transformation-capillaire-salon-allauch.jpg"
-          afterSrc="/photos/Avant_après/apres7-transformation-capillaire-salon-allauch.jpg"
+          beforeSrc="/photos/T00.jpeg"
+          afterSrc="/photos/T03.jpeg"
           beforeAlt="Avant transformation - Balayage / Éclat"
           afterAlt="Après transformation - Balayage / Éclat"
           title="Transformation Balayage / Éclat"

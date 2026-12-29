@@ -3,7 +3,7 @@
 import React, { useRef, useState } from 'react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { Play, Pause, Volume2, VolumeX } from 'lucide-react';
+import { Play, Pause } from 'lucide-react';
 import { SALON_INFO } from '../../data/salonInfo';
 import LetterReveal from '../ui/LetterReveal';
 
@@ -59,11 +59,13 @@ export default function InstagramSection() {
 
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(true);
 
   const togglePlay = () => {
     const video = videoRef.current;
     if (!video) return;
+
+    // Force muted state so audio remains disabled
+    video.muted = true;
 
     if (video.paused) {
       if (typeof video.play === 'function') {
@@ -82,14 +84,6 @@ export default function InstagramSection() {
       }
       setIsPlaying(false);
     }
-  };
-
-  const toggleMute = () => {
-    const video = videoRef.current;
-    if (!video) return;
-    const nextMuted = !isMuted;
-    video.muted = nextMuted;
-    setIsMuted(nextMuted);
   };
 
   return (
@@ -206,12 +200,12 @@ export default function InstagramSection() {
           className="h-full"
         >
           <div className="group relative aspect-[4/5] w-full rounded-2xl sm:rounded-3xl overflow-hidden border border-[#EADFCB] dark:border-gold-400/25 bg-black shadow-xl hover:shadow-2xl transition-all duration-300">
-            {/* HTML5 Video */}
+            {/* HTML5 Video (muted permanently) */}
             <video
               ref={videoRef}
-              src="/photos/IMG_7311.MOV"
+              src="/photos/Avant après balayage.mp4"
               playsInline
-              muted={isMuted}
+              muted
               loop
               preload="metadata"
               onPlay={() => setIsPlaying(true)}
@@ -263,19 +257,6 @@ export default function InstagramSection() {
                     <Pause className="w-4 h-4 fill-current" />
                   ) : (
                     <Play className="w-4 h-4 fill-current translate-x-0.5" />
-                  )}
-                </button>
-
-                <button
-                  type="button"
-                  onClick={toggleMute}
-                  aria-label={isMuted ? 'Activer le son' : 'Couper le son'}
-                  className="p-2 rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-white hover:bg-[#CBA338] hover:text-black transition-colors focus:outline-none focus:ring-2 focus:ring-[#CBA338]"
-                >
-                  {isMuted ? (
-                    <VolumeX className="w-4 h-4" />
-                  ) : (
-                    <Volume2 className="w-4 h-4" />
                   )}
                 </button>
               </div>
